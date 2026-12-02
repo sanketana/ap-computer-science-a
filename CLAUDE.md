@@ -46,7 +46,45 @@ The kit files live in `.kit/` — hidden from the root so a teacher isn't wading
      Everything above it belongs to the kit and is replaced by `sync-kit.sh`.
      Everything from that heading down is this course's, and sync-kit.sh preserves it.
      Fill it in when the course is created. Keep it short. -->
-- Audience:
-- Comes from:
-- Tools:
+- Audience: Grades 9–12 (ages 14–18) preparing for the AP Computer Science A exam in May, on the
+  2025–26 Course and Exam Description (four units). 1:1, live online, 43 × 60 min.
+- Comes from: often some Python or block code; the course assumes no Java.
+- Tools: JDK 21, VS Code with the Extension Pack for Java, `javac`/`java` in a terminal, and a plain
+  text editor for no-autocomplete practice. The exam itself is typed in Bluebook, with no
+  autocomplete and no compiler.
 - Anything opinionated about this course:
+  - **AP Java subset only** (`curriculum.md`, cross-cutting practice 1). No `switch`, `do-while`,
+    inheritance, interfaces, lambdas, 3D arrays or file writing in classwork, homework or solutions.
+    Anything beyond the exam goes only in `practice.md`, headed "Beyond the exam".
+  - **Tag every lesson with its CED topics** in `lesson.yaml: tags`, as `ced-1.12`, from the CED topic
+    map in `curriculum.md`. FRQ sessions also get `frq-1` … `frq-4`.
+  - **College Board material is linked, never copied**: released FRQs, scoring guidelines, CED text, the
+    Java Quick Reference. Link them from AP Central in `resources` or plan §8. Write original FRQ-style
+    tasks instead; never paraphrase a released question closely enough to stand in for it.
+  - **Get the exam facts right.** MCQ: 42 questions, 4 options, 90 min, 55%. FRQ: 4 questions, 90 min,
+    45%, 25 points — Q1 Methods and Control Structures 7 (Part A 4, Part B 3, Part B calls String
+    methods), Q2 Class Design 7, Q3 Data Analysis with ArrayList 5, Q4 2D Array 6. Searching, sorting
+    and recursion are traced, not written, on the exam.
+  - **Every multiple-choice question is original.** No AP Classroom, no question banks, nothing adapted
+    from a released exam. Four options (A–D), one correct, code-tracing heavy, wrong options built from real
+    mistakes (off-by-one, integer division, aliasing). Before a question goes in, run its code and confirm
+    the keyed answer is the actual output. Unit practice sets are the `homework.md` of l10, l20, l26 and
+    l36; the full mock paper is l42's `homework.md`, with its answer key and FRQ scoring in l42's
+    `solutions.md`.
+  - **Solutions return, they don't print**, wherever a spec says "returns" — the rubric penalises printing.
+  - **Projects grow; they aren't rewritten.** Anchor projects (Calculator S3→S6, BankAccount S22→S25,
+    StudentRoster S32) carry forward with working code kept, not replaced. `starter_` files hold only what
+    the student can't be expected to write (for example the provided `Rectangle` class in l08); no large
+    pre-written starters.
+  - **Java files:** default package, one top-level class per `PascalCase.java`, a `main` in every runnable
+    file. Every file in a lesson's `code/` must compile: run `javac -d /tmp/apcsa-build code/*.java` in each
+    lesson folder you touch, alongside `validate.py` (which doesn't compile Java yet — logged in
+    `_drafts/KIT-TODO.md`).
+  - **Legacy code** from the 2024 `Sanketana-Curriculum/Java_AP_CS` repo is in `_drafts/legacy/`, with the
+    old-to-new session map in `_drafts/old-to-new-map.csv`. The files have no extension, often hold several
+    classes in one file (`// Student.java` separators), and are named `L<level>S<session><C|H|E>`
+    (classwork, homework, extra). **Names and the old sheet don't reliably match content** — classify every
+    file by reading it. Port only what fits a lesson: split into one class per file, add the header
+    comment, remove anything outside the AP subset, compile it. Never copy a legacy file unchanged. Keep
+    `_drafts/legacy-map.md` up to date: each legacy file → the lesson it went into, "dsa" (fits the Java
+    DSA follow-on course), or "rejected" with a reason.

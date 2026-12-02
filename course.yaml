@@ -1,18 +1,21 @@
 convention: 1
 kit_version: "0.2"
 track: text-code
-language:
+language: java
 id: ap-computer-science-a
-title: Ap Computer Science A
-subtitle:
+title: AP Computer Science A (Java)
+subtitle: The 2025–26 AP CSA syllabus, from a first program to a full mock exam
 audience:
-  age_min:
-  age_max:
-  prerequisites:
+  age_min: 14
+  age_max: 18
+  prerequisites: "None. Some Python or block coding helps; a complete beginner needs extra time."
 format:
-  sessions: 24
+  sessions: 43
   session_min: 60
   mode: "1:1 live"
-tools: []
+tools:
+  - JDK 21
+  - VS Code with the Extension Pack for Java
+  - A plain text editor (no-autocomplete practice)
 tiers: []
 lessons: []
