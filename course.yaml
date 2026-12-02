@@ -1,0 +1,18 @@
+convention: 1
+kit_version: "0.2"
+track: text-code
+language:
+id: ap-computer-science-a
+title: Ap Computer Science A
+subtitle:
+audience:
+  age_min:
+  age_max:
+  prerequisites:
+format:
+  sessions: 24
+  session_min: 60
+  mode: "1:1 live"
+tools: []
+tiers: []
+lessons: []

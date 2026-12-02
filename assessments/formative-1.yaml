@@ -1,0 +1,9 @@
+# 10 questions, 15 min. Write this once the lessons it covers exist.
+# Worked examples and the full field list: CONVENTION.md §6 and the kit's assessment-template.yaml
+id: formative-1
+title:
+kind: formative
+after:                           # the lesson id this runs after
+covers: []                       # the lesson ids it tests
+duration_min: 15
+questions: []
