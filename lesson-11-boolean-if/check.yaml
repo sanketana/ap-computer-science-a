@@ -1,0 +1,34 @@
+# Unmarked self-check for lesson 11. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down every line this program prints, then run it.
+    code_ref: lesson-11-boolean-if/code/PredictElse.java
+    answer: |
+      big
+      even
+      not huge
+      first
+    explanation: >
+      The first three ifs are separate statements, so each one is checked: 12 is big, 12 is even,
+      and 12 > 20 is false, so its else prints "not huge". The last part is one chain: 12 > 10 is
+      true, so "first" prints and the chain stops, even though 12 is also even.
+  - id: q2
+    type: short
+    prompt: |
+      A friend's grade method starts like this, and gives a B for a mark of 95:
+
+          if (mark >= 80) {
+              return "B";
+          } else if (mark >= 90) {
+              return "A";
+          }
+
+      What's wrong, and how do you fix it?
+    answer: |
+      Only the first true branch runs. 95 >= 80 is true, so the method returns "B" and never
+      reaches the A check. Put mark >= 90 first, then mark >= 80.
+    explanation: >
+      When two conditions overlap, the narrower one has to come first. As written, the "A"
+      branch can never run.

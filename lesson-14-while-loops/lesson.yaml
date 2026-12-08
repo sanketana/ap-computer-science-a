@@ -6,3 +6,20 @@ duration_min: 60
 tier: selection-iteration
 prerequisites: [l11]
 tags: [ced-2.7]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - write a while loop with a condition, a body and an update, and trace it in a table
+  - say exactly how many times a while loop's body runs, and the variable's value when it stops
+  - end a loop with a sentinel value typed by the user
+  - spot a loop that never ends, and stop a program that's stuck in one
+project:
+  name: Reverse Order Generator
+  brief: >
+    A countdown from any number the user types, then a loop that keeps reading numbers until
+    the user types 0.
+resources:
+  - label: The Java Tutorials — The while and do-while statements
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/while.html
+    note: the while part only; do-while isn't on the exam, so skip the second half

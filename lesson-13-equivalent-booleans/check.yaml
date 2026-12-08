@@ -1,0 +1,25 @@
+# Unmarked self-check for lesson 13. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: For each age, write down both answers, then run it.
+    code_ref: lesson-13-equivalent-booleans/code/PredictRewrite.java
+    answer: |
+      false false
+      true false
+    explanation: >
+      outside2 flips the comparisons but keeps &&, and no age is both under 13 and over 19, so it
+      is false for every age. For 15 it happens to agree with outside1; for 25 it doesn't. The
+      right rewrite is age < 13 || age > 19.
+  - id: q2
+    type: short
+    prompt: |
+      Rewrite this condition with no ! in front of the brackets:
+
+          !(score < 50 || attempts >= 3)
+    answer: |
+      score >= 50 && attempts < 3
+    explanation: >
+      De Morgan: !(p || q) is !p && !q. The opposite of score < 50 is score >= 50, and the opposite
+      of attempts >= 3 is attempts < 3.

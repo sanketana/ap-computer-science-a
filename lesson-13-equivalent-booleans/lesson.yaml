@@ -6,3 +6,24 @@ duration_min: 60
 tier: selection-iteration
 prerequisites: [l08, l09, l12]
 tags: [ced-2.6]
+thinking_skills:
+  - mental-modeling
+  - critical-evaluation
+
+outcomes:
+  - rewrite the negation of an && or || condition with De Morgan's laws
+  - prove two boolean expressions are equivalent, or not, with a truth table
+  - find an input that shows a wrong rewrite gives a different answer
+  - compare objects with equals, and say what == compares instead
+project:
+  name: Leap Year Finder
+  brief: >
+    The leap-year rule written twice — as nested ifs and as one boolean expression — and
+    both tested on the same years to show they always agree.
+resources:
+  - label: The Java Tutorials — Equality, relational and conditional operators
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op2.html
+    note: reread the && and || part; De Morgan's laws are built from nothing but these
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: find equals in both the String and the Object section; it's the only way the exam compares objects

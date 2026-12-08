@@ -6,3 +6,20 @@ duration_min: 60
 tier: selection-iteration
 prerequisites: [l14]
 tags: [ced-2.8]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - name the three parts of a for header and the order they run in
+  - say how many times a for loop runs and the last value it uses
+  - rewrite a for loop as a while loop, and a while loop as a for loop
+  - say why a for loop's variable can't be used after the loop
+project:
+  name: Multiplication Table
+  brief: >
+    The ten-line times table for any number the user types, written as a for loop and again
+    as a while loop that prints the same thing.
+resources:
+  - label: The Java Tutorials — The for statement
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html
+    note: stop before the "enhanced for" — that's lesson 28, with arrays

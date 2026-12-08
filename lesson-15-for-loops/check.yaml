@@ -1,0 +1,32 @@
+# Unmarked self-check for lesson 15. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down the three lines this program prints, then run it.
+    code_ref: lesson-15-for-loops/code/PredictForWhile.java
+    answer: |
+      10 7 4 1
+      10 7 4 1
+      k is -2
+    explanation: >
+      Both loops take 3 off k each pass: 10, 7, 4, 1, then -2 fails k > 0. They print the same
+      line. The for loop's k vanishes when its loop ends, which is why a second k can be declared
+      below it; the while loop's k was declared outside, so it still exists, holding -2.
+  - id: q2
+    type: short
+    prompt: |
+      Rewrite this for loop as a while loop that prints exactly the same thing:
+
+          for (int n = 20; n >= 0; n -= 5) {
+              System.out.println(n);
+          }
+    answer: |
+      int n = 20;
+      while (n >= 0) {
+          System.out.println(n);
+          n -= 5;
+      }
+    explanation: >
+      The start goes above the loop, the condition stays in the while, and the update becomes the
+      last line of the body. Both print 20, 15, 10, 5 and 0.

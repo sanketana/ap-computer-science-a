@@ -1,0 +1,32 @@
+# Unmarked self-check for lesson 12. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down true or false for each of the four lines, then run it.
+    code_ref: lesson-12-nested-ifs-compound-booleans/code/PredictLogic.java
+    answer: |
+      false
+      true
+      true
+      true
+    explanation: >
+      a is 5 and b is 12. Line 1: true && false is false. Line 2: true || false is true. Line 3:
+      && comes before ||, so it's a > 3 || (b > 15 && a == 4), which is true || false, true.
+      Reading it left to right gives false. Line 4: !(a > 3) is false, but 12 % 2 == 0 is true,
+      so the || is true.
+  - id: q2
+    type: short
+    prompt: |
+      This line works out an average only when there is something to average:
+
+          if (count != 0 && total / count > 50)
+
+      Your partner swaps the two sides of the &&. For which value of count does the program now
+      crash, and why didn't it before?
+    answer: |
+      count = 0. Before, count != 0 was false, so && skipped the right side and never divided.
+      Swapped, the division total / count happens first and throws ArithmeticException: / by zero.
+    explanation: >
+      Short-circuit evaluation: when the left side of && is false, the right side isn't worked
+      out. The guard has to be on the left.

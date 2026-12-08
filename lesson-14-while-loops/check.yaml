@@ -1,0 +1,26 @@
+# Unmarked self-check for lesson 14. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down everything this program prints, then run it.
+    code_ref: lesson-14-while-loops/code/PredictCountdown.java
+    answer: |
+      5 3 1
+      n is -1
+    explanation: >
+      n goes 5, 3, 1, printing each, then the update makes it -1. The check -1 > 0 is false, so
+      the loop ends without printing -1 — but n is still -1 afterwards.
+  - id: q2
+    type: short
+    prompt: |
+      k starts at 0. How many times does the body of this loop run, and what is k afterwards?
+
+          while (k <= 20) {
+              k += 5;
+          }
+    answer: |
+      5 times. k is 25 afterwards.
+    explanation: >
+      The checks are 0, 5, 10, 15 and 20 <= 20, all true, so 5 passes. The fifth pass makes k 25,
+      and 25 <= 20 is false. Because of the <=, the pass with k equal to 20 still runs.

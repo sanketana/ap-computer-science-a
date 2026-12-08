@@ -6,3 +6,22 @@ duration_min: 60
 tier: selection-iteration
 prerequisites: [l02, l05]
 tags: [ced-2.1, ced-2.2, ced-2.3]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - write comparisons with == != < > <= >= and say that each one is a boolean
+  - write if, if-else and else-if chains, and name the branch that runs for a given input
+  - predict that only the first true branch of a chain runs, so the order of overlapping conditions decides the answer
+project:
+  name: Voting Bot
+  brief: >
+    An age typed at the keyboard, and an answer: you can vote, you can vote in so many years,
+    or that isn't a real age.
+resources:
+  - label: The Java Tutorials — Equality, relational and conditional operators
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op2.html
+    note: "the first table only; the conditional operators are next lesson, and ?: and instanceof aren't on the exam"
+  - label: The Java Tutorials — The if-then and if-then-else statements
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/if.html
+    note: the whole page; its grade example is this lesson's homework written another way

@@ -6,3 +6,23 @@ duration_min: 60
 tier: selection-iteration
 prerequisites: [l11]
 tags: [ced-2.4, ced-2.5]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - combine conditions with &&, || and !, and work out an expression with all three in the right order
+  - predict when short-circuit evaluation skips the right-hand side, and use it to stop a crash
+  - fill in a truth table for a compound condition
+  - turn a nested if into one compound condition, and say when that's clearer
+project:
+  name: Report Card
+  brief: >
+    Three marks in, one result out: fail, pass, merit or distinction — and a single failed
+    subject is a fail, whatever the average.
+resources:
+  - label: The Java Tutorials — Equality, relational and conditional operators
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op2.html
+    note: the "Conditional Operators" section, on && and || and short-circuiting; skip ?:, which isn't on the exam
+  - label: The Java Tutorials — Operators
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/operators.html
+    note: the precedence table; find ! , && and || in it and see which comes first
