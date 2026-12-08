@@ -1,0 +1,32 @@
+# Unmarked self-check for lesson 5. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down the one number this program prints, then run it.
+    code_ref: lesson-05-input-documentation/code/PredictComments.java
+    answer: "4"
+    explanation: >
+      Everything after // and everything between /* and */ is skipped. The only lines that
+      run are nights = 3 and nights = nights + 1.
+  - id: q2
+    type: short
+    prompt: |
+      A method's documentation says "Precondition: people > 0". A call passes 0.
+      Whose mistake is it — the method's or the caller's — and why?
+    answer: |
+      The caller's. A precondition is something the caller must make true before
+      calling; the method is allowed to assume it and doesn't have to check it.
+    explanation: >
+      This is how the AP exam reads preconditions, in multiple-choice and in every
+      free-response question.
+  - id: q3
+    type: short
+    prompt: |
+      After `int nights = input.nextInt();` the next line is
+      `String room = input.nextLine();` and room comes back empty. Why, and what's the fix?
+    answer: |
+      nextInt() reads the number but leaves the end of that line behind, so nextLine()
+      reads just that and returns "". Add input.nextLine(); straight after nextInt().
+    explanation: >
+      The leftover newline. You only need the extra call when text is read after a number.

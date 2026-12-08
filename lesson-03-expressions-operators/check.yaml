@@ -1,0 +1,26 @@
+# Unmarked self-check for lesson 3. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Trace `n` line by line, then write down the three lines this program prints.
+    code_ref: lesson-03-expressions-operators/code/PredictCompound.java
+    answer: |
+      25
+      5
+      4
+    explanation: >
+      n goes 10, 14, 4 (14 % 5), 5, 25. Then 345 % 10 is the last digit, 5, and
+      345 / 10 % 10 is 34 % 10, which is 4.
+  - id: q2
+    type: short
+    prompt: |
+      `double average = (95 + 88 + 79) / 3;` stores 87.0, not 87.33.
+      Why — when `average` is a double?
+    answer: |
+      All four numbers are ints, so the division is integer division and gives 87.
+      Only then is 87 stored in the double, as 87.0. The variable's type doesn't change
+      how the expression on the right is worked out.
+    explanation: >
+      The key idea is order: the right-hand side is evaluated first, using the types
+      of its own operands. Lesson 4 shows the fix.

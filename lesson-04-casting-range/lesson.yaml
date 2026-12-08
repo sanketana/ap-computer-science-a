@@ -6,3 +6,24 @@ duration_min: 60
 tier: objects-methods
 prerequisites: [l03]
 tags: [ced-1.5]
+thinking_skills:
+  - mental-modeling
+  - critical-evaluation
+
+outcomes:
+  - predict the value and type of an expression that mixes int, double and casts
+  - place a (double) cast so that dividing two ints keeps its decimal part
+  - round a positive number with (int) (x + 0.5), and say why it fails for negatives
+  - state the range of an int and predict what Integer.MAX_VALUE + 1 gives
+project:
+  name: Bill Splitter
+  brief: >
+    A bill shared equally among friends in whole cents, with the exact share, each
+    person's payment and the cents that can't be split.
+resources:
+  - label: dev.java — Primitive types
+    url: https://dev.java/learn/language-basics/primitive-types/
+    note: the parts on int and double, and on converting between them
+  - label: Java 21 API — Integer
+    url: https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Integer.html
+    note: look up MAX_VALUE and MIN_VALUE in the field summary; ignore the methods

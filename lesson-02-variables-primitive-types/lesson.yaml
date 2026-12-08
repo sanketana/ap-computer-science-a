@@ -6,3 +6,23 @@ duration_min: 60
 tier: objects-methods
 prerequisites: [l01]
 tags: [ced-1.2, ced-1.4]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - declare and initialise int, double and boolean variables, and choose the right type for a value
+  - trace a sequence of assignments in a trace table, a column per variable and a row per line
+  - explain why assigning one variable to another copies the value, so a two-line swap fails
+  - use final for a value that must not change, and read the error when code tries to change it
+project:
+  name: Exam Marks
+  brief: >
+    Marks for three subjects stored in variables, printed with labels and totalled,
+    with the maximum mark held in a final constant.
+resources:
+  - label: The Java Tutorials — Primitive data types
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html
+    note: read the parts on int, double and boolean; the other five types aren't on the exam
+  - label: The Java Tutorials — Variables
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/variables.html
+    note: the naming rules section is the useful part

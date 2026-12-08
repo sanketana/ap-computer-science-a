@@ -1,0 +1,25 @@
+# Unmarked self-check for lesson 1. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Before running it, write down exactly what this program prints, line breaks included.
+    code_ref: lesson-01-first-java-program/code/PredictEscapes.java
+    answer: |
+      A\nB
+      CD
+      E
+    explanation: >
+      `\\` is one backslash, so the first line shows a backslash and an n rather than a
+      line break. `print("C")` leaves the line open, so `D` joins it; then `\n` breaks
+      the line before `E`.
+  - id: q2
+    type: short
+    prompt: |
+      Your program compiles and runs, but prints `Total:5` where you wanted `Total: 5`.
+      Is that a compile error? What kind of mistake is it, and where do you look?
+    answer: |
+      Not a compile error — it compiled and ran. It's wrong output: the program did what
+      was written. Look at the string before the number: it needs a space after the colon.
+    explanation: >
+      The point is telling the two failures apart. A compile error means nothing ran at all.

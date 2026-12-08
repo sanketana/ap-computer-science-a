@@ -6,3 +6,23 @@ duration_min: 60
 tier: objects-methods
 prerequisites: [l02]
 tags: [ced-1.3, ced-1.6]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - evaluate an expression with + - * / % by hand, using precedence and left-to-right order
+  - predict whether a division gives a whole number or a decimal from the types on each side
+  - use % to find a remainder, test for even or odd, and get the last digit of a number
+  - trace compound assignment and ++ in a trace table
+project:
+  name: Pocket Calculator
+  brief: >
+    All five operations on two numbers, each printed as a sum — the first version of a
+    calculator that grows methods and keyboard input in lesson 6.
+resources:
+  - label: The Java Tutorials — Operators
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/operators.html
+    note: the precedence table; only the arithmetic, assignment and equality rows matter now
+  - label: The Java Tutorials — Assignment, arithmetic and unary operators
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op1.html
+    note: the examples of % and compound assignment; skip the prefix/postfix puzzles

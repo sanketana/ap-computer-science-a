@@ -1,0 +1,26 @@
+# Unmarked self-check for lesson 4. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down the four lines this program prints, then run it.
+    code_ref: lesson-04-casting-range/code/PredictShares.java
+    answer: |
+      33
+      33.333333333333336
+      3
+      -2147483648
+    explanation: >
+      100 / 3 between ints is 33. Casting total first makes it 100.0 / 3. 2.5 + 0.5 is
+      3.0, cast to 3. The largest int plus one wraps round to the smallest int.
+  - id: q2
+    type: short
+    prompt: |
+      `double avg = (double) (sum / count);` gives 87.0 when the real average is 87.33.
+      Move the cast so it gives 87.33, and say why your version works.
+    answer: |
+      `double avg = (double) sum / count;` — the cast now applies to sum before the
+      division, so it's a double divided by an int and the decimal part is kept.
+    explanation: >
+      A cast applies to the one value straight after it. Inside the brackets the
+      division had already thrown the decimal away.

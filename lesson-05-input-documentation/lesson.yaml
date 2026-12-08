@@ -6,3 +6,24 @@ duration_min: 60
 tier: objects-methods
 prerequisites: [l02, l03, l04]
 tags: [ced-1.4, ced-1.7, ced-1.8]
+thinking_skills:
+  - critical-evaluation
+  - ethical-reasoning
+
+outcomes:
+  - read a line of text, a whole number and a decimal from the keyboard with Scanner
+  - predict the empty answer nextLine gives after nextInt, and fix it
+  - say what the compiler skips in a program with //, /* */ and /** */ comments
+  - write a precondition and a postcondition for a method header, and say whose job each one is
+project:
+  name: Hotel Receptionist Bot
+  brief: >
+    A bot that asks a guest's name, number of nights and room type, and prints a booking
+    summary with the cost — documented with a precondition and a postcondition.
+resources:
+  - label: Java 21 API — Scanner
+    url: https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Scanner.html
+    note: a real API page; find nextInt and nextLine in the method summary and read their one-line descriptions
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: the methods you may use on the exam; needed for the homework stretch
