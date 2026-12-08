@@ -1,0 +1,8 @@
+id: l11
+title: "Boolean expressions and if"
+summary: >
+  Programs that choose. if, if-else and else-if chains, and why the order of a chain decides the answer when conditions overlap.
+duration_min: 60
+tier: selection-iteration
+prerequisites: [l02, l05]
+tags: [ced-2.1, ced-2.2, ced-2.3]

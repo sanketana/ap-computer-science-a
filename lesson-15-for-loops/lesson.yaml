@@ -1,0 +1,8 @@
+id: l15
+title: "for loops"
+summary: >
+  Counted loops, and the same loop written as for and as while — the exam asks you to convert between them.
+duration_min: 60
+tier: selection-iteration
+prerequisites: [l14]
+tags: [ced-2.8]

@@ -1,0 +1,8 @@
+id: l28
+title: "Arrays"
+summary: >
+  Fixed-size collections: creating arrays, indexing them, and walking them with for and enhanced for.
+duration_min: 60
+tier: data-collections
+prerequisites: [l15, l16]
+tags: [ced-4.3, ced-4.4]

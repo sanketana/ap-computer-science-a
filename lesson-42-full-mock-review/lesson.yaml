@@ -1,0 +1,8 @@
+id: l42
+title: "Full mock review"
+summary: >
+  Marking a full practice exam sat at home under timed conditions — both sections — with every miss entered in the error log.
+duration_min: 60
+tier: exam-prep
+prerequisites: [l20, l26, l33, l36, l41]
+tags: [exam-prep, all-units]

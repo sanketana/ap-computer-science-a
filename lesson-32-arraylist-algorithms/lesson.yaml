@@ -1,0 +1,8 @@
+id: l32
+title: "ArrayList traversal and algorithms"
+summary: >
+  Removing from a list while walking it — the most common FRQ 3 bug — and working with lists of objects.
+duration_min: 60
+tier: data-collections
+prerequisites: [l24, l27, l29, l30, l31]
+tags: [ced-4.9, ced-4.10]

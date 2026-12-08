@@ -1,0 +1,8 @@
+id: l37
+title: "Linear and binary search"
+summary: >
+  Linear and binary search, why binary search needs sorted data, and how many comparisons each one makes.
+duration_min: 60
+tier: data-collections
+prerequisites: [l19, l28, l32]
+tags: [ced-4.14]

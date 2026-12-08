@@ -1,0 +1,8 @@
+id: l19
+title: "Informal run-time analysis"
+summary: >
+  Counting how many times a statement runs, for single and nested loops, and comparing two algorithms by those counts.
+duration_min: 60
+tier: selection-iteration
+prerequisites: [l14, l15, l16, l17, l18]
+tags: [ced-2.12]

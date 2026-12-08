@@ -1,0 +1,8 @@
+id: l18
+title: "Nested loops"
+summary: >
+  Loops inside loops, and counting how often the inner body runs when its bound depends on the outer variable.
+duration_min: 60
+tier: selection-iteration
+prerequisites: [l15]
+tags: [ced-2.11]

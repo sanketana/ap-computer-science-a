@@ -1,0 +1,8 @@
+id: l06
+title: "Writing and calling methods"
+summary: >
+  Breaking a program into methods that take parameters and return a value. FRQ 1 is "write two methods", so everything after this builds on it.
+duration_min: 60
+tier: objects-methods
+prerequisites: [l03, l05]
+tags: [ced-1.9, ced-1.10]

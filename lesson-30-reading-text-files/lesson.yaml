@@ -1,0 +1,8 @@
+id: l30
+title: "Reading text files"
+summary: >
+  Loading real data from a text file into an array with File, Scanner and split.
+duration_min: 60
+tier: data-collections
+prerequisites: [l05, l27, l28]
+tags: [ced-4.6]

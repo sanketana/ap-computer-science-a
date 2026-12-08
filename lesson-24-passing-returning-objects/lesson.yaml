@@ -1,0 +1,8 @@
+id: l24
+title: "Passing and returning objects"
+summary: >
+  What really happens when an object is passed to a method: changing the object it refers to versus reassigning the parameter.
+duration_min: 60
+tier: class-creation
+prerequisites: [l08, l23]
+tags: [ced-3.6]

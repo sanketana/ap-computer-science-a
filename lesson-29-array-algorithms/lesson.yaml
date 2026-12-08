@@ -1,0 +1,8 @@
+id: l29
+title: "Array algorithms"
+summary: >
+  The standard array algorithms — duplicates, shifting, rotating, reversing, all/any checks — and why the order of copying matters.
+duration_min: 60
+tier: data-collections
+prerequisites: [l28]
+tags: [ced-4.5]

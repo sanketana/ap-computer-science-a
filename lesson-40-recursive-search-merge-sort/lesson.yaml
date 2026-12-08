@@ -1,0 +1,8 @@
+id: l40
+title: "Recursive binary search and merge sort"
+summary: >
+  The two recursive algorithms on the exam, recursive binary search and merge sort, traced call by call.
+duration_min: 60
+tier: data-collections
+prerequisites: [l37, l38, l39]
+tags: [ced-4.17]

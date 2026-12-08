@@ -1,0 +1,8 @@
+id: l33
+title: "FRQ 3: ArrayList practice"
+summary: >
+  FRQ 3, Data Analysis with ArrayList, timed and marked point by point against the official rubric.
+duration_min: 60
+tier: data-collections
+prerequisites: [l31, l32]
+tags: [frq-3]

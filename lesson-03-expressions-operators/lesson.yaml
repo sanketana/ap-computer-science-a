@@ -1,0 +1,8 @@
+id: l03
+title: "Expressions and operators"
+summary: >
+  Evaluating any arithmetic expression by hand, including the two traps the exam sets most often: integer division and %.
+duration_min: 60
+tier: objects-methods
+prerequisites: [l02]
+tags: [ced-1.3, ced-1.6]

@@ -1,0 +1,8 @@
+id: l04
+title: "Casting and range of variables"
+summary: >
+  Predicting what happens when int and double meet: widening, casts that truncate, rounding by cast, and overflow.
+duration_min: 60
+tier: objects-methods
+prerequisites: [l03]
+tags: [ced-1.5]

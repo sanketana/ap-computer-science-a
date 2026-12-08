@@ -1,0 +1,8 @@
+id: l34
+title: "2D arrays"
+summary: >
+  Grids: creating 2D arrays and walking them row by row or column by column.
+duration_min: 60
+tier: data-collections
+prerequisites: [l18, l28]
+tags: [ced-4.11, ced-4.12]

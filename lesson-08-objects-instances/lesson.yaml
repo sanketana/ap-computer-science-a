@@ -1,0 +1,8 @@
+id: l08
+title: "Objects: instances of classes"
+summary: >
+  Naming what you have already used: String and Scanner are objects. Classes, instances, references, null, and two references to one object.
+duration_min: 60
+tier: objects-methods
+prerequisites: [l06, l07]
+tags: [ced-1.12, ced-1.13, ced-1.14]

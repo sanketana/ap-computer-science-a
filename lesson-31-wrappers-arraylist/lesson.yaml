@@ -1,0 +1,8 @@
+id: l31
+title: "Wrapper classes and ArrayList methods"
+summary: >
+  A collection that grows and shrinks: wrapper classes, autoboxing, and the ArrayList methods on the Quick Reference.
+duration_min: 60
+tier: data-collections
+prerequisites: [l24, l28]
+tags: [ced-4.7, ced-4.8]

@@ -1,0 +1,8 @@
+id: l21
+title: "Anatomy of a class"
+summary: >
+  Moving from using classes to writing them, starting from a description in words — private fields, public methods, and what to hide.
+duration_min: 60
+tier: class-creation
+prerequisites: [l06, l08]
+tags: [ced-3.1, ced-3.2, ced-3.3]

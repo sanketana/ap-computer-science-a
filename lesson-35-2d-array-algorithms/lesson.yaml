@@ -1,0 +1,8 @@
+id: l35
+title: "2D array algorithms"
+summary: >
+  The grid algorithms FRQ 4 asks for — row and column sums, searching, neighbours within bounds — on a 2D array of objects.
+duration_min: 60
+tier: data-collections
+prerequisites: [l21, l22, l23, l24, l25, l29, l34]
+tags: [ced-4.13]

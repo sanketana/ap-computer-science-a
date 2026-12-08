@@ -1,0 +1,8 @@
+id: l01
+title: "Your first Java program"
+summary: >
+  From an empty file to a program you compiled and ran yourself, and the first lesson of the exam: the exact characters printed matter.
+duration_min: 60
+tier: objects-methods
+prerequisites: []
+tags: [ced-1.1, ced-1.3]

@@ -1,0 +1,8 @@
+id: l07
+title: "The Math class"
+summary: >
+  Calling a library class's static methods, and the random-integer-in-a-range formula that turns up in some form on almost every exam.
+duration_min: 60
+tier: objects-methods
+prerequisites: [l04, l06]
+tags: [ced-1.11]

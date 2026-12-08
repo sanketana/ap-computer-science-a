@@ -1,0 +1,8 @@
+id: l05
+title: "Input, comments and documentation"
+summary: >
+  Programs that read input with Scanner, and documentation you can read and write — comments, preconditions and postconditions.
+duration_min: 60
+tier: objects-methods
+prerequisites: [l02, l03, l04]
+tags: [ced-1.4, ced-1.7, ced-1.8]

@@ -1,0 +1,8 @@
+id: l16
+title: "Loop algorithms"
+summary: >
+  The standard loop algorithms — sum, average, min, max, count, divisibility — and the starting values that break them.
+duration_min: 60
+tier: selection-iteration
+prerequisites: [l03, l04, l06, l12, l14, l15]
+tags: [ced-2.9]

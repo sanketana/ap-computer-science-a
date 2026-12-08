@@ -1,0 +1,8 @@
+id: l02
+title: "Variables and primitive types"
+summary: >
+  Storing and updating values in int, double and boolean, and the trace table — a column per variable, a row per line — that every later trace depends on.
+duration_min: 60
+tier: objects-methods
+prerequisites: [l01]
+tags: [ced-1.2, ced-1.4]

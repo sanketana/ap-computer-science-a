@@ -1,0 +1,8 @@
+id: l12
+title: "Nested ifs and compound booleans"
+summary: >
+  Combining conditions with &&, || and !, and short-circuit evaluation — which decides whether a line of code crashes.
+duration_min: 60
+tier: selection-iteration
+prerequisites: [l11]
+tags: [ced-2.4, ced-2.5]

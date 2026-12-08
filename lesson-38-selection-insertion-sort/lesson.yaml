@@ -1,0 +1,8 @@
+id: l38
+title: "Selection and insertion sort"
+summary: >
+  Selection sort and insertion sort, traced pass by pass the way the exam asks.
+duration_min: 60
+tier: data-collections
+prerequisites: [l18, l19, l27, l32, l37]
+tags: [ced-4.15]

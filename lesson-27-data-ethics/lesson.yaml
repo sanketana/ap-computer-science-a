@@ -1,0 +1,8 @@
+id: l27
+title: "Data ethics and data sets"
+summary: >
+  What a data set should and shouldn't hold — consent, bias, re-identification — decided before any code stores one.
+duration_min: 60
+tier: data-collections
+prerequisites: [l21, l22, l23, l24, l25]
+tags: [ced-4.1, ced-4.2]

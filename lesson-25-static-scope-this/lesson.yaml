@@ -1,0 +1,8 @@
+id: l25
+title: "static, scope and this"
+summary: >
+  State that belongs to the class rather than one object, the scope rules that decide which variable a name means, and this.
+duration_min: 60
+tier: class-creation
+prerequisites: [l22, l23, l24]
+tags: [ced-3.7, ced-3.8, ced-3.9]

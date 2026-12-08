@@ -1,0 +1,8 @@
+id: l22
+title: "Constructors"
+summary: >
+  Giving every object a valid starting state with constructors, and the shadowing bug that loses FRQ 2 points.
+duration_min: 60
+tier: class-creation
+prerequisites: [l21]
+tags: [ced-3.4]

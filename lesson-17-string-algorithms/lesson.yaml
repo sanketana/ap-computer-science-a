@@ -1,0 +1,8 @@
+id: l17
+title: "String algorithms"
+summary: >
+  Walking a String one character at a time with substring: counting, reversing and building new Strings, the shape of most FRQ 1 Part B answers.
+duration_min: 60
+tier: selection-iteration
+prerequisites: [l09, l13, l15]
+tags: [ced-2.10]

@@ -1,0 +1,8 @@
+id: l13
+title: "Equivalent boolean expressions"
+summary: >
+  Deciding whether two conditions mean the same thing with De Morgan's laws and truth tables, and comparing objects with equals rather than ==.
+duration_min: 60
+tier: selection-iteration
+prerequisites: [l08, l09, l12]
+tags: [ced-2.6]

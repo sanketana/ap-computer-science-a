@@ -1,0 +1,8 @@
+id: l09
+title: "String methods"
+summary: >
+  The String methods on the Java Quick Reference — length, substring, indexOf, equals, compareTo — and where their indexes start and stop.
+duration_min: 60
+tier: objects-methods
+prerequisites: [l05, l08]
+tags: [ced-1.15]

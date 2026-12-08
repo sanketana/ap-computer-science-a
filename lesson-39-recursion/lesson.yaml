@@ -1,0 +1,8 @@
+id: l39
+title: "Recursion"
+summary: >
+  Tracing recursive methods with the call stack: base case, recursive case, and work done before and after the call.
+duration_min: 60
+tier: data-collections
+prerequisites: [l06, l17]
+tags: [ced-4.16]

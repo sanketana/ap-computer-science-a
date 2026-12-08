@@ -1,0 +1,8 @@
+id: l14
+title: "while loops"
+summary: >
+  Repeating until a condition fails: while loops, sentinels, infinite loops, and counting exactly how many times the body runs.
+duration_min: 60
+tier: selection-iteration
+prerequisites: [l11]
+tags: [ced-2.7]

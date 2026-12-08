@@ -1,0 +1,8 @@
+id: l23
+title: "Accessors, mutators and encapsulation"
+summary: >
+  Methods that read and change an object while protecting its state: accessors, mutators with validation, and toString.
+duration_min: 60
+tier: class-creation
+prerequisites: [l22]
+tags: [ced-3.5]

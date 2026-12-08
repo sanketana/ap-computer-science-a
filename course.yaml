@@ -17,5 +17,63 @@ tools:
   - JDK 21
   - VS Code with the Extension Pack for Java
   - A plain text editor (no-autocomplete practice)
-tiers: []
-lessons: []
+tiers:
+  - id: objects-methods
+    title: "Unit 1 — Using Objects and Methods"
+    lessons: [l01, l02, l03, l04, l05, l06, l07, l08, l09, l10]
+  - id: selection-iteration
+    title: "Unit 2 — Selection and Iteration"
+    lessons: [l11, l12, l13, l14, l15, l16, l17, l18, l19, l20]
+  - id: class-creation
+    title: "Unit 3 — Class Creation"
+    lessons: [l21, l22, l23, l24, l25, l26]
+  - id: data-collections
+    title: "Unit 4 — Data Collections"
+    lessons: [l27, l28, l29, l30, l31, l32, l33, l34, l35, l36, l37, l38, l39, l40]
+  - id: exam-prep
+    title: "Exam preparation"
+    lessons: [l41, l42, l43]
+lessons:
+  - l01
+  - l02
+  - l03
+  - l04
+  - l05
+  - l06
+  - l07
+  - l08
+  - l09
+  - l10
+  - l11
+  - l12
+  - l13
+  - l14
+  - l15
+  - l16
+  - l17
+  - l18
+  - l19
+  - l20
+  - l21
+  - l22
+  - l23
+  - l24
+  - l25
+  - l26
+  - l27
+  - l28
+  - l29
+  - l30
+  - l31
+  - l32
+  - l33
+  - l34
+  - l35
+  - l36
+  - l37
+  - l38
+  - l39
+  - l40
+  - l41
+  - l42
+  - l43
