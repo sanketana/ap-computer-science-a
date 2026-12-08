@@ -1,0 +1,32 @@
+# Unmarked self-check for lesson 22. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Settings has no constructor and never assigns its fields. Write down all four lines this program prints, then run it.
+    code_ref: lesson-22-constructors/code/PredictDefaults.java
+    answer: |
+      0
+      0.0
+      false
+      null
+    explanation: >
+      With no constructor written, Java supplies an empty one, so every instance variable keeps its
+      type's default: 0 for int, 0.0 for double, false for boolean and null for a String.
+  - id: q2
+    type: short
+    prompt: |
+      This constructor compiles, but every account it makes has a balance of 0.0. Why, and what is
+      the one-word fix?
+
+          public BankAccount(String owner, double balance) {
+              this.owner = owner;
+              balance = balance;
+          }
+    answer: |
+      The parameter balance hides the instance variable balance, so balance = balance copies the
+      parameter into itself and the field keeps its default, 0.0. The fix is this:
+      this.balance = balance;
+    explanation: >
+      Shadowing: inside the constructor, the plain name means the parameter. this.balance is the
+      object's instance variable.

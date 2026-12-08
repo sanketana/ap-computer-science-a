@@ -1,0 +1,30 @@
+# Unmarked self-check for lesson 24. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down all three lines this program prints, then run it.
+    code_ref: lesson-24-passing-returning-objects/code/PredictRicher.java
+    answer: |
+      15
+      true
+      8
+    explanation: >
+      richer(x, null) returns a, which is x itself, so y is an alias of x and y.add(5) changes x's
+      wallet to 15. y == x is true: same object. The last call compares 3 and 8 and returns the
+      wallet with 8.
+  - id: q2
+    type: short
+    prompt: |
+      This method is meant to empty the caller's account, but after reset(acct) the balance is
+      unchanged. Why, and how would you write a method that does empty it?
+
+          public static void reset(BankAccount a) {
+              a = new BankAccount(a.getOwner(), 0.0);
+          }
+    answer: |
+      a is a copy of the caller's reference. Reassigning it points only the method's copy at a new
+      account; the caller's variable still points at the old one. To empty it, change the object
+      through the parameter: a.withdraw(a.getBalance());
+    explanation: >
+      A method can change the object it is given, but never the caller's variable.

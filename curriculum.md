@@ -882,8 +882,8 @@ replaces the old course's "global variables" session — Java has none.
 
 **Depends on / Feeds.** S22–S24 → S26.
 
-**Homework.** Pizza Ordering App with a static order counter; stretch: a static interest rate applied to
-every account.
+**Homework.** A scope bug hunt (the 2024 age calculator, which never compiled), then the Pizza Ordering App
+with a static order counter; stretch: a static interest rate applied to every account.
 
 **Teacher risk.** Static vs instance needs more than one example. Cut: access modifiers beyond
 `public`/`private` (none are on the exam).

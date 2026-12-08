@@ -6,3 +6,24 @@ duration_min: 60
 tier: class-creation
 prerequisites: [l22]
 tags: [ced-3.5]
+thinking_skills:
+  - mental-modeling
+  - critical-evaluation
+
+outcomes:
+  - write accessors that return an instance variable and mutators that change one, and tell them apart
+  - validate inside a mutator so the object never holds a state that breaks its rules
+  - choose between a void mutator and one that returns a boolean, and use the returned value in the caller
+  - write toString and say when Java calls it
+project:
+  name: Bank Account and ATM
+  brief: >
+    BankAccount gains deposit, a withdraw that returns whether it worked, and toString; ATM.java
+    drives it with a PIN check and a menu loop.
+resources:
+  - label: The Java Tutorials — Defining methods
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/methods.html
+    note: the parts of a method header; compare a void mutator's with an accessor's
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: every method the exam gives you; the accessors and mutators of your own classes are yours to write

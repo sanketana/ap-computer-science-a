@@ -1,0 +1,27 @@
+# Unmarked self-check for lesson 25. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Scoreboard's addPoints has a bug on purpose. Write down the line this program prints, then run it.
+    code_ref: lesson-25-static-scope-this/code/PredictScope.java
+    answer: |
+      0
+    explanation: >
+      int score = 0; inside addPoints declares a new local variable that hides the instance
+      variable. Both calls add to their own local score, which disappears when the method ends, so
+      the board's score is still 0. Deleting "int" (or writing this.score) fixes it, and it prints 8.
+  - id: q2
+    type: short
+    prompt: |
+      Why won't this compile, inside BankAccount?
+
+          public static double getBalanceNow() {
+              return balance;
+          }
+    answer: |
+      A static method belongs to the class and isn't called on any account, so there is no "this"
+      account whose balance it could return. balance is an instance variable: one per account.
+      Make the method non-static.
+    explanation: >
+      javac says: non-static variable balance cannot be referenced from a static context.

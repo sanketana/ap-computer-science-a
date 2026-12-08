@@ -6,3 +6,24 @@ duration_min: 60
 tier: class-creation
 prerequisites: [l06, l08]
 tags: [ced-3.1, ced-3.2, ced-3.3]
+thinking_skills:
+  - mental-modeling
+  - ethical-reasoning
+
+outcomes:
+  - turn a description in words into a class, choosing its instance variables and its methods
+  - explain the compile error when another class uses a private instance variable by name, and why the class is written to cause it
+  - write a class with a constructor, accessors and a method that changes its state, and a program that uses two objects of it
+  - say what code using a class needs to know about it, and who a design leaves out
+project:
+  name: Car
+  brief: >
+    A Car class written from a description — make, fuel, fuel economy, distance travelled — whose
+    run method drives only on fuel it has, and a CarDemo that makes two cars and drives them.
+resources:
+  - label: The Java Tutorials — Declaring classes
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/classdecl.html
+    note: the shape of a class, top to bottom; skip anything about extends and implements
+  - label: The Java Tutorials — Controlling access to members of a class
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html
+    note: read the table; this course only ever uses public and private

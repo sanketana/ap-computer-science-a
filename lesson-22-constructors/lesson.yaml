@@ -6,3 +6,29 @@ duration_min: 60
 tier: class-creation
 prerequisites: [l21]
 tags: [ced-3.4]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - write a constructor that gives every instance variable a value, and say when it runs
+  - write two or more constructors for one class, and say which one a given new calls
+  - say the default value of an unassigned int, double, boolean and object instance variable
+  - find and fix a parameter that shadows an instance variable, using this
+project:
+  name: Bank Account
+  brief: >
+    The anchor project's first version — a BankAccount with a private owner and balance, a
+    no-argument and a parameterised constructor, and a test program that makes one of each.
+resources:
+  - label: The Java Tutorials — Providing constructors for your classes
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/constructors.html
+    note: read up to "default constructor"; skip anything about superclasses
+  - label: The Java Tutorials — Using the this keyword
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/thiskey.html
+    note: the first example is today's shadowing fix; the second, this(...), isn't used in this course
+  - label: AP Central — 2026 free-response questions (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap26-frq-computer-science-a.pdf
+    note: Question 1 is this lesson's homework; don't open it until the timer starts
+  - label: AP Central — 2026 scoring guidelines (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap26-sg-computer-science-a.pdf
+    note: Question 1's criteria, for marking your homework after the 22 minutes

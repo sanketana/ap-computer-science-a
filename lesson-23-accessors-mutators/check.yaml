@@ -1,0 +1,36 @@
+# Unmarked self-check for lesson 23. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down both lines this program prints, then run it.
+    code_ref: lesson-23-accessors-mutators/code/PredictVoid.java
+    answer: |
+      false
+      Card G-3: 30
+    explanation: >
+      addValue(-20) is ignored (it only adds amounts above 0), so the card stays at 40. spend(15)
+      leaves 25, addValue(5) makes 30, and spend(31) asks for more than 30, so it returns false and
+      changes nothing. println(card) calls toString.
+  - id: q2
+    type: short
+    prompt: |
+      A classmate says BankAccount should have a setBalance(double b) method, "so it's complete".
+      Give one reason not to write it.
+    answer: |
+      A setter would let any code set any balance — a negative one, or one that skips the deposit
+      and withdraw rules and the transaction count. A balance should only change through deposit
+      and withdraw, which check every change.
+    explanation: >
+      Encapsulation isn't "a getter and a setter for every field". Write only the mutators the
+      class should allow.
+  - id: q3
+    type: short
+    prompt: |
+      Why does withdraw return a boolean instead of printing "Insufficient balance!" when it refuses?
+    answer: |
+      So the caller finds out whether it worked and decides what to show — the ATM prints
+      "Refused.", another program might print nothing. Printing inside the class forces one message
+      on every caller, and on the exam a method that should return but prints loses the point.
+    explanation: >
+      Returns, doesn't print: the class answers; the program around it talks to the user.

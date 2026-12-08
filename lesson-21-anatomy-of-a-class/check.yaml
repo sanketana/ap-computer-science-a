@@ -1,0 +1,28 @@
+# Unmarked self-check for lesson 21. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down both lines this program prints, then run it.
+    code_ref: lesson-21-anatomy-of-a-class/code/PredictTwoRooms.java
+    answer: |
+      kitchen 22
+      bedroom 18
+    explanation: >
+      Each Thermostat object has its own room and its own target. a goes 19, 21, 22; b goes 19, 18.
+      Calling raise on a never touches b's target.
+  - id: q2
+    type: short
+    prompt: |
+      A student writes this in CarDemo.java and it won't compile:
+
+          Car red = new Car("Toyota", 40.0, 15.0);
+          red.distance = 0;
+
+      Why not, and why is the class written so that this can't compile?
+    answer: |
+      distance is private in Car, so only code inside Car can use it by name. That is on purpose:
+      if any class could set distance (or fuel) directly, nothing would stop it setting a value that
+      breaks the car's rules, such as a negative fuel. Changes go through Car's public methods.
+    explanation: >
+      Encapsulation: the class keeps its own state, and its methods are the only way in.

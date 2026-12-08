@@ -6,3 +6,23 @@ duration_min: 60
 tier: class-creation
 prerequisites: [l08, l23]
 tags: [ced-3.6]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - predict what the caller sees when a method changes an object it was passed, and when it reassigns the parameter
+  - write a method that takes two objects and changes both, checking for null first
+  - write a method that returns an object, and say whether the caller gets a new object or an alias
+  - check a returned reference for null before calling a method on it
+project:
+  name: Bank Account transfers
+  brief: >
+    BankAccount gains a transfer that changes two accounts at once, and Bank.java moves money
+    between three accounts and asks for the richest one and the one with a given owner.
+resources:
+  - label: The Java Tutorials — Passing information to a method or a constructor
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/arguments.html
+    note: read "Passing Reference Data Type Arguments" — it's today's prediction, with circles
+  - label: The Java Tutorials — Returning a value from a method
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/returnvalue.html
+    note: the first half; skip the part about subclasses and interfaces

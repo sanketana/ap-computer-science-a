@@ -6,3 +6,23 @@ duration_min: 60
 tier: class-creation
 prerequisites: [l22, l23, l24]
 tags: [ced-3.7, ced-3.8, ced-3.9]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - declare a static variable and explain why every object sees the same value
+  - write a static method, call it on the class, and say why it can't use an instance variable
+  - say which variable a name means when a local variable, parameter and instance variable share it
+  - use this to reach an instance variable and to pass the current object to another method
+project:
+  name: Bank Account, complete
+  brief: >
+    BankAccount finished: a static count of accounts opened, and account numbers 1001, 1002, 1003
+    handed out automatically by every constructor.
+resources:
+  - label: The Java Tutorials — Understanding class members
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/classvars.html
+    note: class variables and class methods are this lesson's static; read it with the Bicycle example
+  - label: The Java Tutorials — Using the this keyword
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/thiskey.html
+    note: the first half again; this.x = x is lesson 22's fix and today's scope rule
