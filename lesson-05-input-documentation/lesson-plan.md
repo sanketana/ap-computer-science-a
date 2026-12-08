@@ -122,7 +122,10 @@ S5 teacher risk).
      java.util.InputMismatchException`. Show it once; checking input needs `if` and loops (lessons 11 and
      17).
   3. **`Scanner` not imported.** `cannot find symbol` on `Scanner` means the `import` line is missing.
-  4. **`nextDouble()` and the decimal comma.** On a computer set to a language that writes `3,5`,
+  4. **"Resource leak: 'input' is never closed."** VS Code's Java extension shows this warning on any
+     `Scanner` that isn't closed, and colours the folder yellow. It's a warning, not an error: the program
+     runs. Add `input.close();` as the last line of `main`. The AP exam doesn't test it.
+  5. **`nextDouble()` and the decimal comma.** On a computer set to a language that writes `3,5`,
      `nextDouble()` may reject `3.5`. If it happens, say so and move on.
 - **Likely misconceptions:**
   1. *"`nextLine()` is broken."* It does exactly what it says: reads up to the end of the current line.

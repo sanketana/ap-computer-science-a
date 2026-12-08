@@ -76,6 +76,8 @@ public class ReceptionistBot {
         System.out.println("Booking for " + name);
         System.out.println(nights + " nights, " + roomType + " room");
         System.out.println("Cost: " + cost);
+
+        input.close();
     }
 }
 ```

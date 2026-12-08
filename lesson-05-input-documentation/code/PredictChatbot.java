@@ -24,5 +24,7 @@ public class PredictChatbot {
         System.out.print("Where is your hometown? ");
         String hometown = input.nextLine();
         System.out.println("Your hometown is " + hometown);
+
+        input.close();
     }
 }
