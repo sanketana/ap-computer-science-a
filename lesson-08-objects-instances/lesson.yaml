@@ -6,3 +6,24 @@ duration_min: 60
 tier: objects-methods
 prerequisites: [l06, l07]
 tags: [ced-1.12, ced-1.13, ced-1.14]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - say what a class is and what an object is, and create an object with new
+  - call an instance method on an object and use what it returns
+  - predict what happens when two variables refer to the same object and one of them changes it
+  - say what null means and spot the line that throws a NullPointerException
+project:
+  name: Rectangle Comparer
+  brief: >
+    Three real-world rectangles made from a provided Rectangle class, each with its area, and a
+    comparison that shows which is largest.
+  starter: code/Rectangle.java
+resources:
+  - label: The Java Tutorials — Creating objects
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/objectcreation.html
+    note: read "Declaring a variable to refer to an object" and "Instantiating a class"
+  - label: The Java Tutorials — Using objects
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/usingobject.html
+    note: the part on calling an object's methods; skip garbage collection

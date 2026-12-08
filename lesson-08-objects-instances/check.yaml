@@ -1,0 +1,27 @@
+# Unmarked self-check for lesson 8. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down the four lines this program prints, then run it. It uses this lesson's Rectangle class.
+    code_ref: lesson-08-objects-instances/code/PredictObjects.java
+    answer: |
+      10
+      false
+      false
+      true
+    explanation: >
+      c refers to the same rectangle as a, so c.setHeight(5) makes a 2 by 5: area 10. a and b
+      are different objects, so a == b is false; their areas are 10 and 6, so the third line is
+      false too. c == a is true: same object.
+  - id: q2
+    type: short
+    prompt: |
+      Two different Rectangle objects are both 4 by 5. Why is `r1 == r3` false, and how would
+      you check whether they're the same size?
+    answer: |
+      == on objects compares references — whether both variables point at the same object — and
+      these are two objects. Compare the values instead, e.g.
+      r1.getWidth() == r3.getWidth() and r1.getHeight() == r3.getHeight().
+    explanation: >
+      The same trap returns in lesson 9 with Strings, where the answer is equals.

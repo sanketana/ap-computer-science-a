@@ -6,3 +6,23 @@ duration_min: 60
 tier: objects-methods
 prerequisites: [l04, l06]
 tags: [ced-1.11]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - call Math.abs, Math.pow and Math.sqrt, and say which of them return a double
+  - state the range of Math.random(), including the end it never reaches
+  - predict the smallest and largest values of (int) (Math.random() * n) + min
+  - write an expression for a random whole number between two values, both included
+project:
+  name: Dice Simulator
+  brief: >
+    Two dice rolled by a method that uses the random-range formula, each roll and the total
+    printed, and ten runs tallied by hand.
+resources:
+  - label: Java 21 API — Math
+    url: https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Math.html
+    note: find abs, pow, sqrt and random in the method summary; the rest aren't on the exam
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: the Math section is four lines; those four are the exam's whole Math class

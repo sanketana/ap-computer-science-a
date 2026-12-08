@@ -6,3 +6,26 @@ duration_min: 60
 tier: objects-methods
 prerequisites: [l05, l08]
 tags: [ced-1.15]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - number the characters of a String and give its length and last index
+  - predict what substring(a, b) and substring(a) return, and when an index is out of range
+  - use indexOf to find text, and expect -1 when it isn't there
+  - compare Strings with equals rather than ==, and read the sign of compareTo
+project:
+  name: Username Generator
+  brief: >
+    A username built from a full name typed at the keyboard: the first initial, the surname
+    found with indexOf, and the length of the whole name.
+resources:
+  - label: Java 21 API — String
+    url: https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html
+    note: look up substring and indexOf and read their "Throws" lines; most of the page isn't on the exam
+  - label: The Java Tutorials — Manipulating characters in a String
+    url: https://docs.oracle.com/javase/tutorial/java/data/manipstrings.html
+    note: the substring and indexOf parts; skip charAt and the search-and-replace methods
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: the String section lists every String method the exam uses

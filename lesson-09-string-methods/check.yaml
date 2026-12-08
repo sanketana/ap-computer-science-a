@@ -1,0 +1,25 @@
+# Unmarked self-check for lesson 9. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down the four lines this program prints, then run it. For compareTo, "negative", "zero" or "positive" is enough.
+    code_ref: lesson-09-string-methods/code/PredictEquals.java
+    answer: |
+      true
+      false
+      -2   (negative)
+      true
+    explanation: >
+      equals compares characters, so a.equals(b) is true; new String makes a second object,
+      so a == b is false. "car" comes before "cat" (r before t), so compareTo is negative.
+      "cat".substring(1) is "at".
+  - id: q2
+    type: short
+    prompt: |
+      Without running anything: what is `"KEYBOARD".substring(3, 7)`, and how many characters
+      does it have?
+    answer: |
+      "BOAR" — four characters (7 - 3), indexes 3, 4, 5 and 6.
+    explanation: >
+      Number the letters from 0: K0 E1 Y2 B3 O4 A5 R6 D7. substring stops before index 7.

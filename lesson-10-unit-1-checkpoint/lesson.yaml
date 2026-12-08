@@ -6,3 +6,17 @@ duration_min: 60
 tier: objects-methods
 prerequisites: [l01, l02, l03, l04, l05, l06, l07, l08, l09]
 tags: [checkpoint, unit-1]
+thinking_skills:
+  - critical-evaluation
+
+outcomes:
+  - answer four-option Unit 1 questions on paper, close to exam pace, without a compiler
+  - name the rule behind each wrong answer, such as integer division, cast position or the end of substring
+  - keep an error log of every miss, with its topic, its reason and the rule to remember
+resources:
+  - label: AP Central — The AP Computer Science A exam
+    url: https://apcentral.collegeboard.org/courses/ap-computer-science-a/exam
+    note: the exam's format and timing; read the multiple-choice section description
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: everything you're given in the exam; check which Unit 1 methods are on it

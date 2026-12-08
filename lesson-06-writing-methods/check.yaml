@@ -1,0 +1,24 @@
+# Unmarked self-check for lesson 6. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down the two lines this program prints, then run it.
+    code_ref: lesson-06-writing-methods/code/PredictReturn.java
+    answer: |
+      n is 4
+      6
+    explanation: >
+      half(9) returns 4 (integer division), and show prints it. half(half(20)) is half(10),
+      which is 5; half(3) is 1; 5 + 1 is 6.
+  - id: q2
+    type: short
+    prompt: |
+      A question says "write a method that returns the area of a square". Your method prints
+      the area and is declared void. It shows the right number when you test it. What's wrong?
+    answer: |
+      The caller gets nothing back, so it can't store the area or use it in another calculation.
+      The method should be declared int (or double) and end with return side * side;
+    explanation: >
+      "Returns" means a return statement. On the free-response section, printing instead of
+      returning loses marks even when the number on screen is right.

@@ -6,3 +6,23 @@ duration_min: 60
 tier: objects-methods
 prerequisites: [l03, l05]
 tags: [ced-1.9, ced-1.10]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - name the parts of a method header and say which of them make up the signature
+  - write a static method that takes parameters and returns a value, and call it from main
+  - predict that changing an int parameter inside a method leaves the caller's variable alone
+  - choose between returning and printing, and say why a method that should return mustn't print
+project:
+  name: Pocket Calculator
+  brief: >
+    The lesson 3 calculator grown, not rewritten: one method per operation, each returning its
+    answer, and two numbers read from the keyboard.
+resources:
+  - label: The Java Tutorials — Defining methods
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/methods.html
+    note: read the method parts and the naming section; overloading is at the end
+  - label: The Java Tutorials — Returning a value from a method
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/returnvalue.html
+    note: the first half; stop before returning a class or interface

@@ -1,9 +1,130 @@
-# 10 questions, 15 min. Write this once the lessons it covers exist.
-# Worked examples and the full field list: CONVENTION.md §6 and the kit's assessment-template.yaml
+# 10 questions, 15 min, on paper with no compiler. Held in lesson 10, after l09.
+# Every code answer was checked by running it on JDK 21.
 id: formative-1
-title:
+title: Where Unit 1 stands
 kind: formative
-after:                           # the lesson id this runs after
-covers: []                       # the lesson ids it tests
+after: l09
+covers: [l01, l02, l03, l04, l05, l06, l07, l08, l09]
 duration_min: 15
-questions: []
+questions:
+  - id: q1
+    type: predict
+    lesson: l01
+    prompt: Before running, write down exactly what this prints — spaces and quote marks included.
+    code_ref: lesson-01-first-java-program/code/PredictLabels.java
+    answer: |
+      Name: Asha
+      Path: C:\data
+      "done"
+    explanation: >
+      print doesn't end the line, so " Asha" follows "Name:" on the same line. \\ prints one
+      backslash and \" prints a quote mark.
+  - id: q2
+    type: short
+    lesson: l02
+    prompt: |
+      `int a = 5; int b = a; a = 8;` — what does `b` hold now, and why?
+    answer: |
+      5. b = a copied the value 5 into b; changing a afterwards doesn't touch b.
+    explanation: Assignment copies a value at the moment it runs; the two variables aren't linked.
+  - id: q3
+    type: single
+    lesson: l03
+    prompt: |
+      What does `System.out.println(23 / 5 + 23 % 5);` print?
+    options:
+      - { id: a, text: "7.6" }
+      - { id: b, text: "8" }
+      - { id: c, text: "7" }
+      - { id: d, text: "4" }
+    answer: c
+    explanation: >
+      23 / 5 between ints is 4, and 23 % 5 is 3, so 4 + 3 is 7. 7.6 uses 4.6; 8 rounds 4.6 up;
+      4 forgets the remainder.
+  - id: q4
+    type: predict
+    lesson: l04
+    prompt: Before running, write down the four values this prints, decimal points included.
+    code_ref: lesson-04-casting-range/code/PredictAverage.java
+    answer: |
+      83
+      83.0
+      83.66666666666667
+      84
+    explanation: >
+      251 / 3 is integer division: 83. Casting that answer gives 83.0. Casting sum first keeps
+      the decimal. Adding 0.5 and casting rounds 83.67 to 84.
+  - id: q5
+    type: short
+    lesson: l05
+    prompt: |
+      `public static String lastChar(String s)` returns the last character of `s`.
+      Write a precondition and a postcondition for it.
+    answer: |
+      Precondition: s has at least one character (s.length() >= 1).
+      Postcondition: returns the last character of s, i.e. s.substring(s.length() - 1).
+    explanation: >
+      The precondition is what the caller must make true — here, a non-empty String. The
+      postcondition says what is returned.
+  - id: q6
+    type: predict
+    lesson: l06
+    prompt: Before running, write down the three lines this prints.
+    code_ref: lesson-06-writing-methods/code/PredictCalls.java
+    answer: |
+      got 6
+      got 2
+      16
+    explanation: >
+      triple gets a copy of x, so x stays 2. triple(triple(2)) is triple(6), which is 18;
+      18 - 2 is 16.
+  - id: q7
+    type: single
+    lesson: l07
+    prompt: Which values can `(int) (Math.random() * 4) + 2` produce?
+    options:
+      - { id: a, text: "2, 3, 4 and 5" }
+      - { id: b, text: "2, 3, 4, 5 and 6" }
+      - { id: c, text: "0, 1, 2 and 3" }
+      - { id: d, text: "2, 3 and 4" }
+    answer: a
+    explanation: >
+      Math.random() * 4 is under 4, so the cast gives 0 to 3, and + 2 gives 2 to 5 — four values.
+  - id: q8
+    type: predict
+    lesson: l08
+    prompt: Draw the arrows, then write down the two lines this prints. It uses lesson 8's Rectangle class.
+    code_ref: lesson-08-objects-instances/code/PredictShared.java
+    answer: |
+      10 10 15
+      false
+    explanation: >
+      z and y refer to the same rectangle, so z.setWidth(3) makes it 3 by 5. Then y = x moves
+      y's arrow to x's 2 by 5 rectangle. z still refers to the 3 by 5 one, a different object
+      from x.
+  - id: q9
+    type: single
+    lesson: l09
+    prompt: |
+      `String s = "BLUEBOOK";` — what does `s.substring(4, s.length() - 1)` return?
+    options:
+      - { id: a, text: "BOOK" }
+      - { id: b, text: "BOO" }
+      - { id: c, text: "EBOO" }
+      - { id: d, text: "OOK" }
+    answer: b
+    explanation: >
+      length() is 8, so this is substring(4, 7): indexes 4, 5 and 6. BOOK includes the end
+      index; EBOO counts from 1; OOK starts one too late.
+  - id: q10
+    type: short
+    lesson: l09
+    prompt: |
+      A program reads two answers from the user into `String first` and `String second`.
+      Both are "yes". Why should it compare them with `first.equals(second)` rather than
+      `first == second`?
+    answer: |
+      == on objects checks whether both variables refer to the same object. Two Strings read
+      separately are different objects, so == can be false even with the same letters. equals
+      compares the characters.
+    explanation: Lesson 8's references, applied to Strings.
