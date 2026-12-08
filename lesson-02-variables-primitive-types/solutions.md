@@ -70,22 +70,57 @@ Prints the three scores, then `Total: 262`. Compiled and run on JDK 21.
 
 ## 4. Practice projects
 
-**The honest swap**, without a third variable:
+**The honest swap**, with a third variable and then the stretch without one:
 
 ```java
-a = a + b;    // a: 42
-b = a - b;    // b: 12
-a = a - b;    // a: 30
-```
+// The honest swap — swap two ints, first with a third variable, then without one.
 
-Works for negatives too. (It can overflow for huge values — a lesson 4 point, not worth raising unless asked.)
+public class Swap {
+    public static void main(String[] args) {
+        int a = 12;
+        int b = 30;
+
+        int temp = a;    // temp: 12
+        a = b;           // a: 30
+        b = temp;        // b: 12
+        System.out.println("a = " + a + ", b = " + b);
+
+        // Stretch: no third variable. Start again from 12 and 30.
+        a = 12;
+        b = 30;
+        a = a + b;       // a: 42
+        b = a - b;       // b: 12
+        a = a - b;       // a: 30
+        System.out.println("a = " + a + ", b = " + b);
+    }
+}
+```
+Prints `a = 30, b = 12` twice; checked on JDK 21, and with `-5` and `8` it gives `a = 8, b = -5`. Trace table
+for the stretch:
+
+| line | `a` | `b` |
+|---|---|---|
+| `a = a + b;` | 42 | 30 |
+| `b = a - b;` | 42 | 12 |
+| `a = a - b;` | 30 | 12 |
+
+It can overflow for huge values — a lesson 4 point, not worth raising unless asked.
 
 **Table to program:**
 
 ```java
-int p = 4;
-int q = 9;
-int r = p + q;
-p = r;
-r = p - q;
+// Table to program — five lines that produce the trace table exactly.
+// Lines 3 to 5 contain no numbers: every value comes from another variable.
+
+public class TableToProgram {
+    public static void main(String[] args) {
+        int p = 4;          // line 1
+        int q = 9;          // line 2
+        int r = p + q;      // line 3: 13
+        p = r;              // line 4: p is 13
+        r = p - q;          // line 5: r is 4
+        System.out.println(p + " " + q + " " + r);
+    }
+}
 ```
+Prints `13 9 4`; checked on JDK 21. Lines 3 to 5 contain no numbers, which is the stretch.

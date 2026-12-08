@@ -6,3 +6,23 @@ duration_min: 60
 tier: selection-iteration
 prerequisites: [l09, l13, l15]
 tags: [ced-2.10]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - visit every character of a String with substring(i, i + 1) and a loop that stops at length() - 1
+  - count how many times a letter or a short word appears
+  - build a new String one piece at a time, including a reversed copy
+  - compare the String you built with equals, never ==
+project:
+  name: Palindrome Checker
+  brief: >
+    A word typed at the keyboard, reversed by a method that builds a new String, and compared
+    with equals to say whether it reads the same both ways.
+resources:
+  - label: Java 21 API — String
+    url: https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html
+    note: reread substring and its "Throws" line; today's crash is that exception
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: the String section is all the exam lets you use; there's no charAt and no toUpperCase on it

@@ -96,11 +96,92 @@ from the last five minutes is `return a + b + c;`; `add(1, 2, 3)` is `6`.
 
 ## 4. Practice projects
 
-**The unit converter:** `return c * 9 / 5 + 32;` works only because `c` is a `double`. `100` → `212.0`,
-`37` → `98.6`, `5` km → `3.1068559611866697` miles (`5 / 1.609344`). The stretch line is
-`System.out.println(fahrenheitToCelsius(celsiusToFahrenheit(37.0)));`, which prints `37.0` with
-`(f - 32) * 5 / 9`. Other orderings of the arithmetic can print something like `36.99999999999999` — if
-that happens, it's lesson 4's note on `double`s, not a bug.
+**The unit converter**, with the stretch:
 
-**Two classes talking:** `squareArea` is `return rectangleArea(side, side);`. Compile with
-`javac Geometry.java GeometryDemo.java` and run `java GeometryDemo`.
+```java
+// The unit converter — three conversions, each a method that returns a double.
+// The stretch converts 37.0 there and back in one line, with no variables.
+
+import java.util.Scanner;
+
+public class UnitConverter {
+    /** Returns c degrees Celsius in Fahrenheit. */
+    public static double celsiusToFahrenheit(double c) {
+        return c * 9 / 5 + 32;
+    }
+
+    /** Returns f degrees Fahrenheit in Celsius. */
+    public static double fahrenheitToCelsius(double f) {
+        return (f - 32) * 5 / 9;
+    }
+
+    /** Returns km kilometres in miles. */
+    public static double kmToMiles(double km) {
+        return km / 1.609344;
+    }
+
+    /** Returns kg kilograms in pounds. */
+    public static double kgToPounds(double kg) {
+        return kg * 2.20462;
+    }
+
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        System.out.print("A number: ");
+        double n = input.nextDouble();
+
+        System.out.println(n + " C is " + celsiusToFahrenheit(n) + " F");
+        System.out.println(n + " km is " + kmToMiles(n) + " miles");
+        System.out.println(n + " kg is " + kgToPounds(n) + " pounds");
+
+        System.out.println(fahrenheitToCelsius(celsiusToFahrenheit(37.0)));
+        input.close();
+    }
+}
+```
+Run on JDK 21: `100` → `212.0 F`, `62.13711922373339` miles, `220.462` pounds; `37` → `98.6 F`; `5` →
+`3.1068559611866697` miles. The last line always prints `37.0`. `c * 9 / 5` works only because `c` is a
+`double`. Other orderings of the arithmetic can print something like `36.99999999999999` — that's lesson 4's
+note on `double`s, not a bug.
+
+**Two classes talking:**
+
+```java
+// Two classes talking — static methods for rectangles and squares.
+// squareArea does no multiplying of its own: it calls rectangleArea.
+
+public class Geometry {
+    /** Returns the area of a w by h rectangle. Precondition: w > 0 and h > 0. */
+    public static int rectangleArea(int w, int h) {
+        return w * h;
+    }
+
+    /** Returns the perimeter of a w by h rectangle. Precondition: w > 0 and h > 0. */
+    public static int rectanglePerimeter(int w, int h) {
+        return 2 * (w + h);
+    }
+
+    /** Returns the area of a square. Precondition: side > 0. */
+    public static int squareArea(int side) {
+        return rectangleArea(side, side);
+    }
+
+    public static void main(String[] args) {
+        System.out.println("Run GeometryDemo to see these methods used from another class.");
+    }
+}
+```
+```java
+// Calls Geometry's static methods from a second class, with the class name in front.
+
+public class GeometryDemo {
+    public static void main(String[] args) {
+        System.out.println("Area of 4 by 7: " + Geometry.rectangleArea(4, 7));
+        System.out.println("Perimeter of 4 by 7: " + Geometry.rectanglePerimeter(4, 7));
+        System.out.println("Area of a 5 by 5 square: " + Geometry.squareArea(5));
+    }
+}
+```
+Compile with `javac Geometry.java GeometryDemo.java` and run `java GeometryDemo`: `Area of 4 by 7: 28`,
+`Perimeter of 4 by 7: 22`, `Area of a 5 by 5 square: 25`. Checked on JDK 21. `Geometry` has its own `main`
+because every runnable file in this course does.

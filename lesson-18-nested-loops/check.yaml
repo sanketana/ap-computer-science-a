@@ -1,0 +1,29 @@
+# Unmarked self-check for lesson 18. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down all three lines this program prints, then run it.
+    code_ref: lesson-18-nested-loops/code/PredictGrid.java
+    answer: |
+      1 2 3 4
+      2 4 6 8
+      3 6 9 12
+    explanation: >
+      The outer loop runs 3 times, and on each pass the inner loop runs col from 1 to 4. The
+      println is after the inner loop, so each row's four products share a line.
+  - id: q2
+    type: short
+    prompt: |
+      How many times does the println inside this code run? Answer without running it.
+
+          for (int i = 0; i < 5; i++) {
+              for (int j = 0; j < i; j++) {
+                  System.out.println(i + j);
+              }
+          }
+    answer: |
+      10 times: 0 + 1 + 2 + 3 + 4.
+    explanation: >
+      The inner loop runs i times on each pass, and i goes 0, 1, 2, 3, 4. When i is 0 the inner
+      loop doesn't run at all.

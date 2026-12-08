@@ -145,7 +145,16 @@ public class Equivalence {
 }
 ```
 
-Eight rows, every one ending `true`, then `equivalent: true`. Run on JDK 21. In the stretch:
+Eight rows, every one ending `true`, then `equivalent: true`. Run on JDK 21. The stretch replaces the body
+of `right` three times, running the program after each:
+
+```java
+return !(a || b || !c);     // equivalent: true
+return !a || !b && c;       // equivalent: false
+return !(a || b) || c;      // equivalent: false
+```
+
+The counterexample rows, from those runs:
 
 - `!(a || b || !c)` **is** equivalent: De Morgan gives `!a && !b && c`.
 - `!a || !b && c` isn't. Counterexamples: `true false true`, `false true true`, `false true false`,

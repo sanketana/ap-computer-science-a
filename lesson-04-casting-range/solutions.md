@@ -66,10 +66,66 @@ Prices like `10.10` print as `10.1`; formatting to two places isn't on the exam.
 
 ## 4. Practice projects
 
-**Round to the cent:** `(int) (price * 100 + 0.5) / 100.0` — `2.345` → `2.35`. Negatives:
-`(int) (price * 100 - 0.5) / 100.0` — `-2.345` → `-2.35`. `(int) (4.35 * 100)` is `434` because
-`4.35 * 100` is `434.99999999999994`.
+**Round to the cent**, with the stretch:
 
-**The overflow clock:** `secondsPerYear` is `31536000`. 68 years is `2144448000`; 69 years overflows to
-`-2118983296`. `Integer.MAX_VALUE / secondsPerYear` is `68`: the most whole years an `int` can count in
-seconds. With `long`, 69 years is `2175984000`.
+```java
+// Round to the cent — a price rounded to two decimal places with a cast.
+// Only a cast, *, + and /.
+
+public class RoundCents {
+    public static void main(String[] args) {
+        double price = 2.345;
+        double rounded = (int) (price * 100 + 0.5) / 100.0;
+        System.out.println(price + " rounds to " + rounded);
+
+        // Stretch: a negative price needs - 0.5. The cast cuts towards zero, so
+        // + 0.5 pushes -234.5 up to -234.0 and the cast keeps -234: the wrong way.
+        double negative = -2.345;
+        double negRounded = (int) (negative * 100 - 0.5) / 100.0;
+        System.out.println(negative + " rounds to " + negRounded);
+
+        System.out.println((int) (4.35 * 100));
+        System.out.println(4.35 * 100);
+    }
+}
+```
+Prints `2.345 rounds to 2.35`, `-2.345 rounds to -2.35`, then `434` and `434.99999999999994`; checked on
+JDK 21. With the first expression: `2.344` → `2.34`, `19.999` → `20.0`, `0.005` → `0.01`. `(int) (4.35 * 100)`
+is `434` because `4.35 * 100` is `434.99999999999994` and the cast cuts off the decimals.
+
+**The overflow clock**, with the stretch and the beyond-the-exam line:
+
+```java
+// The overflow clock — seconds in a number of years, all in int arithmetic.
+// 68 years still fits in an int; 69 overflows to a negative number.
+
+public class SecondsAlive {
+    public static void main(String[] args) {
+        int secondsPerYear = 60 * 60 * 24 * 365;
+        System.out.println("Seconds per year: " + secondsPerYear);
+
+        int years = 68;
+        System.out.println(years + " years: " + years * secondsPerYear);
+        years = 69;
+        System.out.println(years + " years: " + years * secondsPerYear);
+
+        // Stretch: the most whole years an int can count in seconds.
+        System.out.println("Most years that fit: " + Integer.MAX_VALUE / secondsPerYear);
+
+        // Beyond the exam: long holds 64-bit whole numbers.
+        System.out.println(years + " years as a long: " + (long) secondsPerYear * years);
+    }
+}
+```
+Prints, on JDK 21:
+
+```
+Seconds per year: 31536000
+68 years: 2144448000
+69 years: -2118983296
+Most years that fit: 68
+69 years as a long: 2175984000
+```
+
+There's no error message because `int` arithmetic wraps around silently: Java doesn't check for overflow.
+`Integer.MAX_VALUE / secondsPerYear` is `68`, the most whole years an `int` can count in seconds.

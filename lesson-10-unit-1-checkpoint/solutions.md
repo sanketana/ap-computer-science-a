@@ -33,25 +33,85 @@ next recap. Keep a copy of the topics the student missed: lesson 20's checkpoint
 
 ## 3. Practice projects
 
-**Write the question:** run the student's code before accepting the key. Good distractors are ones you can
-name; reject any that no real mistake would produce.
+**Write the question.** The student's question will be their own; run its code before accepting the key, and
+reject any wrong option that no real mistake would produce. A complete model answer:
 
-**The receipt:** methods along these lines:
+> ```java
+> String s = "COMPUTER";
+> int n = s.length() / 3;
+> System.out.println(s.substring(n, n + 3) + (7 / 2));
+> ```
+>
+> What is printed?
+>
+> A. `MPU3.5` — integer division missed: `7 / 2` worked out as `3.5`
+> B. `MPU3` — correct
+> C. `MPUT3` — `substring`'s end index included
+> D. `OMP3` — indexes counted from 1, so `n` is taken as the second letter
+
+Run on JDK 21 to confirm the key:
 
 ```java
-public static double total(double price, int quantity) {
-    return price * quantity;
-}
+// Runs the model question's code, to confirm the keyed answer.
 
-public static int roundToWhole(double amount) {
-    return (int) (amount + 0.5);
-}
-
-public static String receiptCode(String item) {
-    return item.substring(0, 3) + ((int) (Math.random() * 900) + 100);
+public class QuestionCheck {
+    public static void main(String[] args) {
+        String s = "COMPUTER";
+        int n = s.length() / 3;
+        System.out.println(s.substring(n, n + 3) + (7 / 2));
+    }
 }
 ```
+It prints `MPU3`, so the key is **B**. `8 / 3` is `2`, and `substring(2, 5)` is `"MPU"`.
 
-Watch the brackets in `receiptCode`: without them round the random part, `+ 100` joins as text. The
-random part's range is 100 to 999 (`* 900`, `+ 100`). Item names shorter than three letters crash
-`substring(0, 3)` — a precondition to document.
+**The receipt**, with the stretch:
+
+```java
+// The receipt — item, total, total rounded to the nearest whole unit, and a receipt code.
+// Every calculation is a method that returns; main only reads and prints.
+
+import java.util.Scanner;
+
+public class Receipt {
+    /** Returns price times quantity. */
+    public static double total(double price, int quantity) {
+        return price * quantity;
+    }
+
+    /** Returns amount rounded to the nearest whole number. Precondition: amount >= 0. */
+    public static int roundToWhole(double amount) {
+        return (int) (amount + 0.5);
+    }
+
+    /** Returns the item's first three letters and a random number from 100 to 999.
+     *  Precondition: item has at least three characters. */
+    public static String receiptCode(String item) {
+        int number = (int) (Math.random() * 900) + 100;
+        return item.substring(0, 3) + number;
+    }
+
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        System.out.print("Item: ");
+        String item = input.nextLine();
+        System.out.print("Price: ");
+        double price = input.nextDouble();
+        System.out.print("Quantity: ");
+        int quantity = input.nextInt();
+
+        double t = total(price, quantity);
+        System.out.println();
+        System.out.println("Item:     " + item);
+        System.out.println("Total:    " + t);
+        System.out.println("Rounded:  " + roundToWhole(t));
+        System.out.println("Code:     " + receiptCode(item));
+        input.close();
+    }
+}
+```
+Run on JDK 21 with `Blue pen`, `2.25`, `2`: `Total: 4.5`, `Rounded: 5`, and a code like `Blu554`. With `Tea`,
+`0.5`, `3`: `Total: 1.5`, `Rounded: 2`. The brackets in `receiptCode` matter: without them round the random
+part, `+ 100` would join as text. The number is always 100 to 999, so always three digits. This version reads
+the item with `nextLine()` first, so there's no leftover newline to fix; if the student asks for the item after
+a number, they need lesson 5's throw-away `nextLine()`. Lessons used: 3 (`*`), 4 (cast), 5 (`Scanner`), 6
+(methods), 7 (`Math.random`), 9 (`substring`); lesson 8's objects appear as the String and the `Scanner`.

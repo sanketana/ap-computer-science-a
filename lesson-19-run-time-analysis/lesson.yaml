@@ -6,3 +6,20 @@ duration_min: 60
 tier: selection-iteration
 prerequisites: [l14, l15, l16, l17, l18]
 tags: [ced-2.12]
+thinking_skills:
+  - mental-modeling
+  - selective-judgment
+
+outcomes:
+  - count exactly how many times a statement inside a single loop runs
+  - count the inner body of nested loops, as n × m and as the triangular count when the inner bound depends on the outer
+  - check a count by adding a counter variable, and compare two algorithms by their counts
+project:
+  name: Loop Counter
+  brief: >
+    The three loop shapes — single, square and triangle — each with a counter, printed for
+    several values of n next to the count worked out by hand.
+resources:
+  - label: AP Central — AP Computer Science A course page
+    url: https://apcentral.collegeboard.org/courses/ap-computer-science-a
+    note: the Course and Exam Description is linked from here; topic 2.12 is today's

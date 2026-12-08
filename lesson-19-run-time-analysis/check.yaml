@@ -1,0 +1,24 @@
+# Unmarked self-check for lesson 19. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down the number this prints before you run it.
+    code_ref: lesson-19-run-time-analysis/code/PredictCount.java
+    answer: |
+      30
+    explanation: >
+      i takes 0, 2, 4, 6 and 8, and the inner loop runs 10 - i times: 10 + 8 + 6 + 4 + 2 = 30.
+      Multiplying 5 by 10 gives 50, the most common wrong answer.
+  - id: q2
+    type: short
+    prompt: |
+      Loop A is a single loop that runs n times. Loop B is two nested loops that each run n times.
+      For n = 1000, how many times does each run its innermost body, and what happens to each count
+      if n doubles to 2000?
+    answer: |
+      A runs 1,000 times; B runs 1,000,000 times. When n doubles, A runs 2,000 times (twice as many)
+      and B 4,000,000 times (four times as many).
+    explanation: >
+      A single loop's count grows in step with n; a nested loop's grows with n × n, so doubling n
+      multiplies it by four.

@@ -6,3 +6,23 @@ duration_min: 60
 tier: selection-iteration
 prerequisites: [l03, l04, l06, l12, l14, l15]
 tags: [ced-2.9]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - keep a running sum and count in a loop, and turn them into an average without integer division
+  - keep a running minimum or maximum, and start it at a value that can't give a wrong answer
+  - test divisibility with % and take a number apart digit by digit with % 10 and / 10
+  - write isPrime as a method that returns, and use it inside another loop
+project:
+  name: Prime Checker
+  brief: >
+    An isPrime method that returns true or false, then a loop that lists and counts every
+    prime below a number the user types.
+resources:
+  - label: The Java Tutorials — The for statement
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html
+    note: reread the first example; every algorithm today is a for loop with a variable kept outside it
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: find Integer.MIN_VALUE and Integer.MAX_VALUE; they're the safe starting values for a max and a min

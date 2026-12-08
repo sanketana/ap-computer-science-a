@@ -76,25 +76,62 @@ student who writes it as a returning method, `makeUsername(String fullName)`, ha
 
 ## 4. Practice projects
 
-**Three initials:**
+**Three initials**, which is the stretch (finding the second space):
 
 ```java
-int s1 = name.indexOf(" ");
-String rest = name.substring(s1 + 1);         // "Devi Rao"
-int s2 = rest.indexOf(" ");
-String initials = name.substring(0, 1) + rest.substring(0, 1) + rest.substring(s2 + 1, s2 + 2);
+// Three initials — from a three-part name typed at the keyboard.
+// indexOf finds only the first space, so cut after it and search what's left.
+
+import java.util.Scanner;
+
+public class Initials {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        System.out.print("Full name (three parts): ");
+        String name = input.nextLine();
+
+        int s1 = name.indexOf(" ");
+        String rest = name.substring(s1 + 1);       // "Devi Rao"
+        int s2 = rest.indexOf(" ");
+        String initials = name.substring(0, 1) + rest.substring(0, 1) + rest.substring(s2 + 1, s2 + 2);
+
+        System.out.println(initials);
+        input.close();
+    }
+}
 ```
+`Asha Devi Rao` → `ADR`, `Li Mei Chen` → `LMC`; checked on JDK 21. Trace for `Asha Devi Rao`: `s1` is `4`,
+`rest` is `"Devi Rao"`, `s2` is `4`, and `rest.substring(5, 6)` is `"R"`.
 
-`Asha Devi Rao` → `ADR`.
-
-**The word censor:**
+**The word censor**, with the stretch:
 
 ```java
-int pos = sentence.indexOf(word);
-String stars = "**********".substring(0, word.length());
-System.out.println(sentence.substring(0, pos) + stars + sentence.substring(pos + word.length()));
-```
+// The word censor — replaces the first time a word appears with stars of the same length.
+// Precondition: word is in sentence, and is no longer than the star String.
 
-`the exam is hard` → `the exam is ****`; `hard work beats hard luck` → `**** work beats hard luck` (first
-one only). If the word isn't there, `pos` is `-1` and `substring(0, -1)` crashes. Words longer than the
-star String crash too — a precondition worth writing down.
+public class Censor {
+    public static void main(String[] args) {
+        String stars = "********************";
+
+        String sentence = "the exam is hard";
+        String word = "hard";
+        int pos = sentence.indexOf(word);
+        System.out.println(sentence.substring(0, pos) + stars.substring(0, word.length())
+                + sentence.substring(pos + word.length()));
+
+        sentence = "hard work beats hard luck";
+        pos = sentence.indexOf(word);
+        System.out.println(sentence.substring(0, pos) + stars.substring(0, word.length())
+                + sentence.substring(pos + word.length()));
+
+        sentence = "the hard part is over";
+        pos = sentence.indexOf(word);
+        System.out.println(sentence.substring(0, pos) + stars.substring(0, word.length())
+                + sentence.substring(pos + word.length()));
+    }
+}
+```
+Prints `the exam is ****`, `**** work beats hard luck` (first one only) and `the **** part is over`: the word
+at the end, the start and the middle. Checked on JDK 21. If the word isn't there, `pos` is `-1` and
+`substring(0, -1)` throws `StringIndexOutOfBoundsException`. A word longer than the star String crashes too;
+both are in the precondition.

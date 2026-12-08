@@ -1,0 +1,30 @@
+# Unmarked self-check for lesson 17. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down both lines this program prints, then run it.
+    code_ref: lesson-17-string-algorithms/code/PredictBuild.java
+    answer: |
+      spots
+      2
+    explanation: >
+      Each letter goes on the left of result, so the word comes out reversed: "stops" becomes
+      "spots". The count adds one for each "s", and "stops" has two.
+  - id: q2
+    type: short
+    prompt: |
+      This loop is meant to count how many times "ab" appears in s. It crashes for every s that
+      isn't empty. Why, and what should the loop condition be?
+
+          for (int i = 0; i < s.length(); i++) {
+              if (s.substring(i, i + 2).equals("ab")) {
+                  count++;
+              }
+          }
+    answer: |
+      On the last pass, i is s.length() - 1, so substring(i, i + 2) asks for one character past the
+      end and throws StringIndexOutOfBoundsException. The condition should be i < s.length() - 1
+      (the same as i + 2 <= s.length()).
+    explanation: >
+      A two-character window has one fewer starting position than the String has letters.

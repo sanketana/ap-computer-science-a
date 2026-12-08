@@ -1,0 +1,52 @@
+SANKETANA FRQ 1 PRACTICE — WeatherStation
+Methods and Control Structures · 7 points (Part A 4, Part B 3)
+
+Time: 22 minutes. Type your answer in a plain text editor. Don't compile it and don't run it.
+An original question written in the exam's format. It is not a released AP question.
+
+------------------------------------------------------------------------------------------
+
+A weather station records how much rain falls each hour of a day. The class WeatherStation
+contains a helper method rainfallAt and two methods for you to write.
+
+public class WeatherStation {
+    /** Returns the rainfall, in mm, recorded in the given hour.
+     *  Precondition: 0 <= hour <= 23 */
+    public static int rainfallAt(int hour) {
+        /* implementation not shown */
+    }
+
+    /** Returns the hour from start to end, inclusive, with the most rainfall.
+     *  If several hours tie for the most, returns the earliest of them.
+     *  Precondition: 0 <= start <= end <= 23 */
+    public static int wettestHour(int start, int end) {
+        /* to be implemented in part A */
+    }
+
+    /** Returns the first letter of each word of name, followed by the number of words.
+     *  Precondition: name has at least one word; words are separated by single spaces;
+     *                name does not start or end with a space. */
+    public static String stationCode(String name) {
+        /* to be implemented in part B */
+    }
+}
+
+------------------------------------------------------------------------------------------
+
+PART A. Write wettestHour. You must use rainfallAt appropriately to receive full credit.
+
+For example, suppose the rainfall from hour 0 to hour 23 is 0 every hour except 4 mm at
+hour 3, 9 mm at hour 7, 9 mm at hour 8 and 2 mm at hour 15.
+
+    call                    returns   why
+    wettestHour(0, 23)      7         hours 7 and 8 tie with 9 mm; 7 is earlier
+    wettestHour(8, 23)      8
+    wettestHour(10, 14)     10        every hour is 0 mm; 10 is the earliest
+    wettestHour(15, 15)     15        only one hour
+
+PART B. Write stationCode.
+
+    call                                 returns
+    stationCode("North Hill Farm")       "NHF3"
+    stationCode("Kew")                   "K1"
+    stationCode("Lower Glen Road Weir")  "LGRW4"

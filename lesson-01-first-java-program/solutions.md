@@ -58,12 +58,46 @@ the way they predicted.
 
 ## 4. Practice projects
 
-**The escape test**, one statement:
+**The escape test:**
 
 ```java
-System.out.println("\"Hello,\" she said.\nThe file is in C:\\apcsa\\lesson01\nA backslash looks like \\ and a quote looks like \"");
+// The escape test — three lines of tricky output.
+// Version 1 uses three println statements; the stretch is the single one below them.
+
+public class EscapeTest {
+    public static void main(String[] args) {
+        System.out.println("\"Hello,\" she said.");
+        System.out.println("The file is in C:\\apcsa\\lesson01");
+        System.out.println("A backslash looks like \\ and a quote looks like \"");
+
+        System.out.println();
+
+        // Stretch: one statement, every line break from \n.
+        System.out.println("\"Hello,\" she said.\nThe file is in C:\\apcsa\\lesson01\nA backslash looks like \\ and a quote looks like \"");
+    }
+}
+```
+Both halves print the same three lines, checked on JDK 21:
+
+```
+"Hello," she said.
+The file is in C:\apcsa\lesson01
+A backslash looks like \ and a quote looks like "
 ```
 
-**Break it on purpose.** A missing `}` at the end of `main` usually gives one message
-(`reached end of file while parsing`); an unescaped quote gives two (`')' expected` and `';' expected`), because once the string ends early
-the rest of the line is unreadable.
+Check for trailing spaces with the student: put the cursor at the end of each line in the output.
+
+**Break it on purpose.** One complete answer, made by breaking a copy of `FavouriteSports.java` five ways and
+compiling each on JDK 21:
+
+| mistake | message | how you'd find it from the message |
+|---|---|---|
+| missing `;` after `println("My two sports")` | `FavouriteSports.java:3: error: ';' expected` | line 3, and the `^` points just past the `)` |
+| last `}` deleted | `FavouriteSports.java:5: error: reached end of file while parsing` | the line is the last one: count the `{` and `}` |
+| `system.out.println` (lower-case s) | `FavouriteSports.java:4: error: package system does not exist` | Java read `system` as a package name; check capitals on that line |
+| file saved as `Favourite.java` | `class FavouriteSports is public, should be declared in a file named FavouriteSports.java` | the message names the fix |
+| `"My "two" sports"` | `')' expected` and `';' expected`, both on line 3 | the stretch answer: one mistake, two messages |
+
+The stretch: the unescaped quote ends the String after `My `, so Java reads `two` as code, and nothing after it
+on the line makes sense: two messages from one mistake. A student's predictions will be rougher; what to look
+for is that they read the line number and the `^` before anything else.

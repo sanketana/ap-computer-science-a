@@ -191,6 +191,52 @@ public class CinemaTicket {
 ```
 
 Prints `200`, `250`, `120`, `100`, `150`, `250`, `100` for the seven cases in `main`. Run on JDK 21. The
-order of the `if`s is the rule order; each `return` ends the method, so no `else` is needed. The Sunday rule,
-`if (day == 7 && age < 12) return 0;`, has to go above the child rule (or the child gets 120); placing it
-first is simplest. It changes only test cases with a child on a Sunday.
+order of the `if`s is the rule order; each `return` ends the method, so no `else` is needed.
+
+The stretch, with the Sunday rule:
+
+```java
+// Cinema Ticket, stretch — children go free on a Sunday.
+// The line to look at: the Sunday rule, which must come before the child rule.
+
+public class CinemaTicketSunday {
+    /**
+     * Returns the ticket price in rupees.
+     * Precondition: age >= 0; day is 1 (Monday) to 7 (Sunday).
+     */
+    public static int price(int age, int day, boolean student) {
+        if (day == 2) {
+            return 100;
+        }
+        if (day == 7 && age < 12) {
+            return 0;
+        }
+        if (age < 12 || age >= 65) {
+            return 120;
+        }
+        if (student && day <= 5) {
+            return 150;
+        }
+        if (day >= 6) {
+            return 250;
+        }
+        return 200;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(price(30, 1, false));
+        System.out.println(price(30, 6, false));
+        System.out.println(price(8, 6, false));
+        System.out.println(price(70, 2, false));
+        System.out.println(price(19, 3, true));
+        System.out.println(price(19, 7, true));
+        System.out.println(price(19, 2, true));
+        System.out.println(price(8, 7, false));
+        System.out.println(price(8, 2, false));
+    }
+}
+```
+
+Prints the same seven prices, then `0` for a child on a Sunday and `100` for a child on a Tuesday; checked on
+JDK 21. The Sunday rule has to go above the child rule, or the child gets 120; it can go above or below the
+Tuesday rule, since a Sunday is never a Tuesday. Only test cases with a child on a Sunday change.

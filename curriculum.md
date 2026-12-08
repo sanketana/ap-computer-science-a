@@ -728,8 +728,9 @@ This replaces the old course's Big-O session: the exam asks for counts, not nota
 **What this session is for.** The first timed free-response question. FRQ 1 (Methods and Control
 Structures, 7 points: Part A 4, Part B 3) is built from everything in Units 1 and 2.
 
-**Session shape.** The FRQ session shape, using the 2026 released FRQ 1, linked from AP Central and not
-copied (cross-cutting practice 5). Misses go into the error log.
+**Session shape.** The FRQ session shape, using a Sanketana-written FRQ 1 in the 2025–26 format
+(WeatherStation). The 2026 released FRQ 1 is set inside a class and its Part A is a constructor, so it waits
+for S22's homework. Misses go into the error log.
 
 **Deliverable.** **The first FRQ 1, scored out of 7.**
 
@@ -798,7 +799,9 @@ the getter return?
 
 **Depends on / Feeds.** S21 → S23, S24, S25.
 
-**Homework.** Add an account type and a third constructor; stretch: reject a negative opening balance.
+**Homework.** Add an account type and a third constructor. Then the 2026 released FRQ 1 (linked from AP
+Central, not copied), 22 minutes timed, marked against the official scoring guidelines and logged; its
+Part A is a constructor. Stretch: reject a negative opening balance.
 
 **Teacher risk.** None in particular; it is a short session. If ahead, start S23's mutators.
 
@@ -1291,7 +1294,7 @@ the last two sessions.
 #### S42 · Full mock review  (l42, exam-prep, 60 min)
 **What this session is for.** Marking a full practice exam the student sat at home in the week before:
 42 multiple-choice questions in 90 minutes, then four FRQs in 90 minutes, typed with no autocomplete.
-Every question is Sanketana-written in the 2025–26 format; the released 2026 FRQs were used up in S20–S36.
+Every question is Sanketana-written in the 2025–26 format; the released 2026 FRQs were used up in S22–S36.
 The paper is this lesson's `homework.md`; the answer key and FRQ scoring guidelines are its `solutions.md`.
 
 **Session shape.** Mark the FRQs together against the scoring guidelines, then review the multiple-choice
@@ -1343,7 +1346,8 @@ into a written plan for the student's own practice.
 7. **All multiple-choice questions are Sanketana-written.** Unit practice sets, the three checks and the
    mock are original questions in the 2025–26 format: four options, A–D, code-tracing heavy, each tagged
    with its CED topic. No AP Classroom, no third-party question banks. Free-response practice uses the
-   released 2026 FRQs (linked) for the four FRQ sessions, and original questions everywhere else.
+   released 2026 FRQs (linked): FRQ 1 in S22's homework, FRQs 2–4 in the S26, S33 and S36 sessions. Every
+   other free-response question is original, including S20's.
 
 ### CED topic map
 
@@ -1422,10 +1426,10 @@ The full practice exam in S42 is practice material, not one of the three.
   largest on the exam. The S10 and S20 checkpoints can absorb one lost session each if the student is
   on track; past that, start earlier or add sessions.
 - **Only one year of released FRQs (2026) uses the new 25-point format.** Older released questions don't
-  match it (arrays in FRQ 3, inheritance in FRQ 2, old point values), so every practice FRQ outside the four
-  FRQ sessions is written new. Older ones may be linked for reading; they are never adapted.
+  match it (arrays in FRQ 3, inheritance in FRQ 2, old point values), so every other practice FRQ is written
+  new, S20's included. Older ones may be linked for reading; they are never adapted.
 - **Writing the questions is the largest content job in the course.** About 150 original
-  multiple-choice questions (four unit sets, three checks, the 42-question mock) plus eight original FRQs (a second one of each type for homework, and the mock's four).
+  multiple-choice questions (four unit sets, three checks, the 42-question mock) plus nine original FRQs (S20's timed FRQ 1, a second one of each type for homework, and the mock's four).
   Each needs checking against the CED and running, not just reading.
 - **Legacy code doesn't match its old labels.** Files from the 2024 `Java_AP_CS` repo must be classified
   by reading them, and some (for example `Hero1TicTacToe`) use `switch` or inheritance and need rework.

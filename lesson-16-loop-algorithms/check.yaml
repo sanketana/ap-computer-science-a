@@ -1,0 +1,29 @@
+# Unmarked self-check for lesson 16. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down all four lines this program prints, then run it.
+    code_ref: lesson-16-loop-algorithms/code/PredictAverage.java
+    answer: |
+      count: 5
+      sum: 17
+      3
+      3.4
+    explanation: >
+      The loop keeps 1, 2, 3, 5 and 6 (4 is a multiple of 4). That's five numbers adding up to 17.
+      17 / 5 is integer division, 3; casting the count to double gives 17 / 5.0, which is 3.4.
+  - id: q2
+    type: short
+    prompt: |
+      This method is meant to return the smallest of the marks it reads, all between 0 and 100.
+      It returns 0 every time, even when no mark is 0. What's wrong, and what is the fix?
+
+          int lowest = 0;
+          // loop: read each mark; if (mark < lowest) lowest = mark;
+    answer: |
+      lowest starts at 0, and no mark is less than 0, so it is never replaced. Start it at the
+      first mark, or at Integer.MAX_VALUE (or 100, the largest possible mark).
+    explanation: >
+      A running minimum must start at a value that any real value can beat, or at a real value.
+      0 is the smallest possible mark, so nothing beats it.

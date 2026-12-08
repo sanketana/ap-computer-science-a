@@ -1,8 +1,22 @@
 id: l20
 title: "Unit 2 checkpoint and FRQ 1 practice"
 summary: >
-  The first timed free-response question: FRQ 1, Methods and Control Structures, written in 22 minutes and marked point by point against the official rubric.
+  The first timed free-response question: FRQ 1, Methods and Control Structures, written in 22 minutes and marked point by point against a 7-point scoring guide.
 duration_min: 60
 tier: selection-iteration
 prerequisites: [l06, l09, l11, l12, l13, l14, l15, l16, l17, l18, l19]
 tags: [frq-1, checkpoint, unit-2]
+thinking_skills:
+  - critical-evaluation
+
+outcomes:
+  - write a complete FRQ 1 answer — two methods — on screen in 22 minutes, with no autocomplete and no compiler
+  - mark your own answer point by point against a scoring guide built like the official ones, and say why each lost point was lost
+  - add every lost point to the error log, with the rule that would have kept it
+resources:
+  - label: AP Central — 2026 scoring guidelines (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap26-sg-computer-science-a.pdf
+    note: read the first two pages — what earns an algorithm point, and the errors readers ignore
+  - label: AP Central — Past exam questions
+    url: https://apcentral.collegeboard.org/courses/ap-computer-science-a/exam/past-exam-questions
+    note: where every released question and scoring guideline lives

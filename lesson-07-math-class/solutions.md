@@ -77,9 +77,55 @@ left-to-right concatenation. The twelve-sided version changes `6` to `12` and no
 
 ## 4. Practice projects
 
-**The PIN maker:** `return (int) (Math.random() * 9000) + 1000;` — edges `1000` and `9999`. Digits:
-`pin / 1000`, `pin / 100 % 10`, `pin / 10 % 10`, `pin % 10`.
+**The PIN maker**, with the stretch:
 
-**Savings with interest:** `return start * Math.pow(1 + rate, years);`. 1000, 5%, 10 years →
-`1628.894626777442`; rounded with `(int) (amount * 100 + 0.5) / 100.0` → `1628.89`. 0 years →
-`Math.pow(1.05, 0)` is `1.0`, so `1000.0`. Checked on JDK 21.
+```java
+// The PIN maker — a random four-digit PIN from a method, then its digits and their sum.
+// Edges: Math.random() of 0.0 gives 1000; of 0.9999999 gives 9999.
+
+public class PinMaker {
+    /** Returns a random whole number from 1000 to 9999. */
+    public static int newPin() {
+        return (int) (Math.random() * 9000) + 1000;
+    }
+
+    public static void main(String[] args) {
+        int pin = newPin();
+        System.out.println("PIN: " + pin);
+
+        // Stretch: the four digits, with / and % only.
+        int d1 = pin / 1000;
+        int d2 = pin / 100 % 10;
+        int d3 = pin / 10 % 10;
+        int d4 = pin % 10;
+        System.out.println(d1 + " " + d2 + " " + d3 + " " + d4);
+        System.out.println("Sum: " + (d1 + d2 + d3 + d4));
+    }
+}
+```
+Two runs on JDK 21 printed `3428` (digits `3 4 2 8`, sum `17`) and `6381` (sum `18`). The paper check:
+`(int) (0.0 * 9000) + 1000` is `1000`; `(int) (0.9999999 * 9000) + 1000` is `(int) 8999.9991 + 1000`, `9999`.
+
+**Savings with interest**, with the stretch:
+
+```java
+// Savings with interest — amount = start * (1 + rate)^years, with Math.pow.
+// The stretch rounds to the cent with lesson 4's cast.
+
+public class Savings {
+    /** Returns start grown at rate per year for years years. Precondition: years >= 0. */
+    public static double amountAfter(double start, double rate, int years) {
+        return start * Math.pow(1 + rate, years);
+    }
+
+    public static void main(String[] args) {
+        double amount = amountAfter(1000, 0.05, 10);
+        System.out.println(amount);
+        System.out.println((int) (amount * 100 + 0.5) / 100.0);
+        System.out.println(amountAfter(1000, 0.05, 0));
+    }
+}
+```
+Prints `1628.894626777442`, `1628.89`, `1000.0`; checked on JDK 21. The unrounded amount has many decimal
+places because `1.05` multiplied by itself ten times has that many, and `double` keeps about sixteen
+significant digits of it.

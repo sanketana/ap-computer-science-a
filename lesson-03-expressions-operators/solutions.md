@@ -69,17 +69,61 @@ calculator must be kept for lesson 6, crash included; lesson 11 is where it lear
 
 ## 4. Practice projects
 
-**Seconds to clock time**, with days:
+**Seconds to clock time**, with the stretch:
 
 ```java
-int total = 200000;
-int days = total / 86400;
-int hours = total % 86400 / 3600;
-int minutes = total % 3600 / 60;
-int seconds = total % 60;
+// Seconds to clock time — hours, minutes and seconds, then days too.
+// Only / and %. No if, no subtraction, and no variable assigned twice.
+
+public class ClockTime {
+    public static void main(String[] args) {
+        int total = 7384;
+        int hours = total / 3600;
+        int minutes = total % 3600 / 60;
+        int seconds = total % 60;
+        System.out.println(total + " seconds is " + hours + " h " + minutes + " min " + seconds + " s");
+
+        // Stretch: days as well.
+        int big = 200000;
+        int d = big / 86400;
+        int h = big % 86400 / 3600;
+        int m = big % 3600 / 60;
+        int s = big % 60;
+        System.out.println(big + " seconds is " + d + " d " + h + " h " + m + " min " + s + " s");
+    }
+}
 ```
+Prints `7384 seconds is 2 h 3 min 4 s` and `200000 seconds is 2 d 7 h 33 min 20 s`; checked on JDK 21. With
+the same three lines: `59` → `0 h 0 min 59 s`, `60` → `0 h 1 min 0 s`, `0` → `0 h 0 min 0 s`. The stretch
+works because `total % 3600 / 60` takes the minutes from what's left after whole hours, without subtracting.
 
-`200000` → `2 d 7 h 33 min 20 s`; `7384` → `0 d 2 h 3 min 4 s`.
+**Fewest coins**, the `%=` version:
 
-**Fewest coins**, the `%=` version: `int owed = 87; int fifties = owed / 50; owed %= 50;` and so on down
-the coins. `87` → `1, 1, 1, 1, 1, 0`; `99` → `1, 2, 0, 1, 2, 0`.
+```java
+// Fewest coins — how many 50, 20, 10, 5, 2 and 1 cent coins make the change.
+// The stretch version: one variable for what's still owed, updated with %= after each coin.
+
+public class Change {
+    public static void main(String[] args) {
+        int amount = 87;
+        int owed = amount;
+
+        int fifties = owed / 50;
+        owed %= 50;
+        int twenties = owed / 20;
+        owed %= 20;
+        int tens = owed / 10;
+        owed %= 10;
+        int fives = owed / 5;
+        owed %= 5;
+        int twos = owed / 2;
+        owed %= 2;
+        int ones = owed;
+
+        System.out.println(amount + " cents: " + fifties + " x 50, " + twenties + " x 20, " + tens
+                + " x 10, " + fives + " x 5, " + twos + " x 2, " + ones + " x 1");
+    }
+}
+```
+Prints `87 cents: 1 x 50, 1 x 20, 1 x 10, 1 x 5, 1 x 2, 0 x 1`. Checked on JDK 21: `99` → `1, 2, 0, 1, 2, 0`;
+`3` → `0, 0, 0, 0, 1, 1`; `0` → all zeros. Trace for `87`: `owed` goes 87, 37, 17, 7, 2, 0.

@@ -6,3 +6,19 @@ duration_min: 60
 tier: selection-iteration
 prerequisites: [l15]
 tags: [ced-2.11]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - say that the inner loop runs all the way through for every single pass of the outer loop
+  - count how many times an inner body runs when the inner bound is a number, and when it is the outer variable
+  - print a pattern row by row, with print inside the inner loop and println after it
+project:
+  name: Number Pattern
+  brief: >
+    A triangle of numbers whose height the user chooses — row 1 is 1, row 2 is 1 2, and so on —
+    then the same triangle with one counter that keeps going.
+resources:
+  - label: The Java Tutorials — The for statement
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html
+    note: nothing new about nesting here; check you can say the order the three header parts run in
