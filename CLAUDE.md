@@ -83,8 +83,8 @@ The kit files live in `.kit/` — hidden from the root so a teacher isn't wading
   - **Reuse old projects; don't replace them.** Teachers have taught the 2024 projects for many batches, so
     a lesson keeps an old project's **name, theme and task** wherever its concept fits, and only the code is
     rewritten. Legacy code is in `_drafts/legacy/` (local only — `_drafts/` is gitignored), with the
-    old-to-new session map in `_drafts/old-to-new-map.csv`, including teachers' feedback columns where filled
-    in. The files have no extension, often hold several classes in one file (`// Student.java`
+    old-to-new session map in `_drafts/old-to-new-map.csv`, which lists each old session's class project and
+    homework. The files have no extension, often hold several classes in one file (`// Student.java`
     separators), and are named `L<level>S<session><C|H|E>` (classwork, homework, extra). **Names and the old
     sheet don't reliably match content**: group files into projects by reading them.
   - **Every legacy project gets one verdict**, recorded in `_drafts/legacy-map.md` with its evidence:
@@ -94,8 +94,9 @@ The kit files live in `.kit/` — hidden from the root so a teacher isn't wading
     - **Move** — the concept is outside AP (linked lists, inheritance, threads…): mark "dsa" for the Java DSA
       follow-on course. Never discarded.
     - **Retire** — only for one of three reasons: (1) no session in `curriculum.md` teaches its concept and it
-      isn't DSA material; (2) fixing it would make it a different project; (3) teachers marked it "Drop" in
-      the feedback columns. Being old, messy or using out-of-subset syntax is a reason to refine, not retire.
+      isn't DSA material; (2) fixing it would make it a different project; (3) Abhinav marked it "Drop" when
+      reviewing `_drafts/legacy-map.md`. Never retire on your own judgement of quality alone: propose Refine
+      and say what is wrong. Being old, messy or using out-of-subset syntax is a reason to refine, not retire.
   - **Evidence before a verdict:** compile it, run it with normal and edge inputs (0, negatives, empty input,
     boundaries), and grep for `switch`, `do {`, `extends`, `implements`, `interface`, `->` and `? :`.
   - **Porting:** one class per `PascalCase.java`, header comment, AP subset only, compiles. Never copy a
