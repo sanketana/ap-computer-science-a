@@ -421,7 +421,7 @@ fine), create three rectangles and report which has the largest area.
 
 **Deliverable.** `RectangleDemo.java`.
 
-**Depends on / Feeds.** S6 → S9, S13, S21–S24.
+**Depends on / Feeds.** S6, S7 → S9, S13, S21, S24.
 
 **Homework.** Predict the output of five aliasing snippets; stretch: mark the lines that throw a
 `NullPointerException`.
@@ -470,7 +470,7 @@ reason.
 
 **Deliverable.** The error log, started.
 
-**Depends on / Feeds.** S1–S9 → S11, S43.
+**Depends on / Feeds.** S1–S9 → S43.
 
 **Homework.** The Unit 1 practice set: Sanketana-written multiple-choice questions in exam format
 (cross-cutting practice 7).
@@ -560,7 +560,7 @@ same list of years to show they agree.
 
 **Deliverable.** `LeapYear.java`, two ways.
 
-**Depends on / Feeds.** S8, S12 → S16, S21.
+**Depends on / Feeds.** S8, S9, S12 → S17.
 
 **Homework.** Ten De Morgan rewrites; stretch: find an input where a wrong rewrite gives a different answer.
 
@@ -639,9 +639,10 @@ thinking, and the initialisation mistakes that break them.
 
 **Deliverable.** `PrimeChecker.java`.
 
-**Depends on / Feeds.** S6, S14, S15 → S19, S20, S29.
+**Depends on / Feeds.** S3, S4, S6, S12, S14, S15 → S19, S20, S28.
 
-**Homework.** FizzBuzz 2 plus a sum-of-digits method; stretch: list the perfect numbers below 10,000.
+**Homework.** FizzBuzz 2 plus Oddish vs Evenish (is a number's digit sum odd or even?); stretch: list the
+perfect numbers below 10,000.
 
 **Teacher risk.** Too many algorithms for one hour. Cut: digit extraction (it is in the homework); protect
 the max-initialisation prediction.
@@ -666,7 +667,7 @@ last pass?
 
 **Deliverable.** **`Palindrome.java`.**
 
-**Depends on / Feeds.** S9, S15 → S20.
+**Depends on / Feeds.** S9, S13, S15 → S19, S20, S39.
 
 **Homework.** Count vowels in a sentence and replace one word with another; stretch: count overlapping
 matches of `"aa"` in `"aaaa"`.
@@ -734,8 +735,8 @@ copied (cross-cutting practice 5). Misses go into the error log.
 
 **Depends on / Feeds.** S6, S9, S11–S19 → S26, S42.
 
-**Homework.** A second FRQ 1 under time — an older released question, adapted; stretch: the Unit 2
-practice set.
+**Homework.** The Unit 2 practice set (cross-cutting practice 7); stretch: a second FRQ 1 under time,
+Sanketana-written in the 2025–26 format.
 
 **Teacher risk.** The student can't finish in 22 minutes. Record the timed score, then let them finish
 untimed. Cut: the second scoring pass.
@@ -895,11 +896,11 @@ checklist (header, private fields, constructor, return types) is shown before th
 
 **Deliverable.** **The first FRQ 2, scored out of 7.**
 
-**Depends on / Feeds.** S21–S25 → S35, S42. The second formative check (`formative-2`) runs after this
+**Depends on / Feeds.** S20, S21–S25 → S42. The second formative check (`formative-2`) runs after this
 session, in S27's recap.
 
-**Homework.** A second FRQ 2 under time — an older released question with no inheritance, adapted;
-stretch: the Unit 3 practice set.
+**Homework.** The Unit 3 practice set (cross-cutting practice 7); stretch: a second FRQ 2 under time,
+Sanketana-written in the 2025–26 format.
 
 **Teacher risk.** Public fields and a missing constructor cost easy points. The checklist is there for
 that; if it still happens, it goes in the error log before anything else.
@@ -987,7 +988,7 @@ completions and as parts of FRQs.
 
 **Deliverable.** `DuplicateEliminator.java`.
 
-**Depends on / Feeds.** S28 → S30, S32, S35.
+**Depends on / Feeds.** S28 → S32, S35.
 
 **Homework.** Rotate an array left by k places; stretch: reverse in place without a second array.
 
@@ -1015,7 +1016,7 @@ top score.
 
 **Deliverable.** `MarksFileAnalyser.java`.
 
-**Depends on / Feeds.** S5, S28 → S31, S32.
+**Depends on / Feeds.** S5, S27, S28 → S32.
 
 **Homework.** A word counter for a text file; stretch: the longest word.
 
@@ -1070,7 +1071,7 @@ everyone below a threshold.
 
 **Deliverable.** **`StudentRoster.java`.**
 
-**Depends on / Feeds.** S24, S27, S30, S31 → S33, S37, S38.
+**Depends on / Feeds.** S24, S27, S29, S30, S31 → S33, S37, S38.
 
 **Homework.** Remove all duplicates from an ArrayList; stretch: merge two sorted lists into one.
 
@@ -1089,7 +1090,7 @@ that use arrays no longer match the format and aren't used.
 
 **Depends on / Feeds.** S31, S32 → S42.
 
-**Homework.** A second FRQ 3 under time — an older ArrayList-only question, adapted.
+**Homework.** A second FRQ 3 under time, Sanketana-written in the 2025–26 format.
 
 **Teacher risk.** The student uses array syntax (`list[i]`) on an ArrayList, which the rubric penalises.
 Name it before the timer starts.
@@ -1107,7 +1108,8 @@ Name it before the timer starts.
 
 **Predict-then-run.** The print order of a column-major traversal of a 3 × 3 grid.
 
-**Build.** `IdentityMatrix.java`: build an n × n identity matrix, then its transpose.
+**Build.** `IdentityMatrix.java`: check whether a grid is an identity matrix, then build an n × n one and
+its transpose.
 
 **Deliverable.** `IdentityMatrix.java`.
 
@@ -1156,14 +1158,14 @@ are never cut.
 
 **Depends on / Feeds.** S34, S35 → S42.
 
-**Homework.** A second FRQ 4 under time — an older released question, adapted; stretch: the Unit 4
-practice set.
+**Homework.** The Unit 4 practice set (cross-cutting practice 7); stretch: a second FRQ 4 under time,
+Sanketana-written in the 2025–26 format.
 
 **Teacher risk.** Running out of time on the traversal. Record the timed score, then finish untimed.
 
 #### S37 · Linear and binary search  (l37, data-collections, 60 min)
 **New concepts:** linear search · binary search · sorted precondition · comparison counts
-**Project:** Track the Bot
+**Project:** Search Comparer
 
 **What this session is for.** The two searches, and why binary search needs sorted data and is faster.
 
@@ -1181,10 +1183,12 @@ practice set.
 
 **Depends on / Feeds.** S19, S28, S32 → S38, S40.
 
-**Homework.** Oddish vs Evenish; stretch: linear search that returns every matching index.
+**Homework.** Linear search that returns the index of the last match instead of the first; stretch:
+linear search that returns every matching index.
 
 **Teacher risk.** The binary search midpoint and bounds. Protect the pass-count prediction. The old
-course used Tower of Hanoi here; it needs recursion and moves to S39.
+course used Tower of Hanoi here; it needs recursion and moves to S39. The old Track the Bot project moved a
+robot and never searched; it goes to S28's practice projects, and Oddish vs Evenish to S16's homework.
 
 #### S38 · Selection and insertion sort  (l38, data-collections, 60 min)
 **New concepts:** selection sort · insertion sort · tracing passes · counting comparisons
@@ -1205,7 +1209,7 @@ missing from the old course; bubble sort and quicksort are not on the exam.
 
 **Deliverable.** `SortRecords.java`.
 
-**Depends on / Feeds.** S19, S27, S32, S37 → S40.
+**Depends on / Feeds.** S18, S19, S27, S32, S37 → S40.
 
 **Homework.** Trace both sorts on a given array, pass by pass; stretch: count swaps on already-sorted data.
 
@@ -1227,7 +1231,8 @@ write it.
 
 **Predict-then-run.** A recursive method that prints before and after its call: the full output.
 
-**Build.** `TileCounter.java`: count the tiles in a triangular stack recursively, printing each call.
+**Build.** `TileCounter.java`: count the ways to tile a 2 × N wall with 2 × 1 tiles recursively, printing
+each call.
 
 **Deliverable.** `TileCounter.java`.
 
@@ -1236,7 +1241,8 @@ write it.
 **Homework.** Trace Tower of Hanoi for three discs; stretch: count the moves for n discs.
 
 **Teacher risk.** Students try to "see" the whole recursion at once. Use the call stack drawn as frames.
-Cut: recursion on arrays; Strings are enough.
+Tile Counter makes two calls per call, so trace it only up to n = 5. Cut: recursion on arrays; Strings
+are enough.
 
 #### S40 · Recursive binary search and merge sort  (l40, data-collections, 60 min)
 **New concepts:** recursive binary search · merge sort · split and merge
@@ -1415,10 +1421,11 @@ The full practice exam in S42 is practice material, not one of the three.
 - **43 sessions is tight for a complete beginner.** Unit 4 is the first to be squeezed, and it is the
   largest on the exam. The S10 and S20 checkpoints can absorb one lost session each if the student is
   on track; past that, start earlier or add sessions.
-- **Only one year of released FRQs (2026) uses the new 25-point format.** Older questions need adapting:
-  arrays out of FRQ 3, inheritance out of FRQ 2, and re-marking against the new point values.
+- **Only one year of released FRQs (2026) uses the new 25-point format.** Older released questions don't
+  match it (arrays in FRQ 3, inheritance in FRQ 2, old point values), so every practice FRQ outside the four
+  FRQ sessions is written new. Older ones may be linked for reading; they are never adapted.
 - **Writing the questions is the largest content job in the course.** About 150 original
-  multiple-choice questions (four unit sets, three checks, the 42-question mock) plus the mock's four FRQs.
+  multiple-choice questions (four unit sets, three checks, the 42-question mock) plus eight original FRQs (a second one of each type for homework, and the mock's four).
   Each needs checking against the CED and running, not just reading.
 - **Legacy code doesn't match its old labels.** Files from the 2024 `Java_AP_CS` repo must be classified
   by reading them, and some (for example `Hero1TicTacToe`) use `switch` or inheritance and need rework.
