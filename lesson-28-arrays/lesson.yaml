@@ -6,3 +6,23 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l15, l16]
 tags: [ced-4.3, ced-4.4]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - create an array with new or an initialiser list, and say what an unassigned element holds
+  - read and change an element by its index, and say which index is the last and why
+  - traverse an array with an indexed for loop and with an enhanced for loop, and say why the enhanced for can't change the array
+  - explain an ArrayIndexOutOfBoundsException from its message and fix the loop that caused it
+project:
+  name: Temp Manager
+  brief: >
+    TempManager.java: a week of temperatures typed into an array, printed day by day beside a
+    parallel array of day names, with the average and the hottest day.
+resources:
+  - label: The Java Tutorials — Arrays
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html
+    note: creating, initialising and accessing an array; stop before "Copying Arrays"
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: arrays aren't on it — length, indexes and the loops have to be known by heart

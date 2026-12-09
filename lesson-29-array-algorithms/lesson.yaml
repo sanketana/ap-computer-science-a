@@ -6,3 +6,24 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l28]
 tags: [ced-4.5]
+thinking_skills:
+  - mental-modeling
+  - selective-judgment
+
+outcomes:
+  - find duplicates and count distinct values with nested loops, comparing each element only with the ones before it
+  - shift and rotate an array in place, and say which direction the loop must run so no value is overwritten before it's copied
+  - reverse an array in place by swapping pairs up to the middle
+  - write "are all…" and "is any…" checks that return as soon as the answer is known, and compare adjacent pairs without going out of bounds
+project:
+  name: Duplicate Eliminator
+  brief: >
+    DuplicateEliminator.java: report which values repeat and how often, count the distinct values,
+    and build a new array holding each value once in the order it first appears.
+resources:
+  - label: The Java Tutorials — Arrays
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html
+    note: lesson 28's page; the algorithms here use nothing beyond it
+  - label: AP Central — AP Computer Science A course page
+    url: https://apcentral.collegeboard.org/courses/ap-computer-science-a
+    note: the Course and Exam Description lists the standard array algorithms under topic 4.5

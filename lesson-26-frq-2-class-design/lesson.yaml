@@ -1,8 +1,25 @@
 id: l26
 title: "FRQ 2: class design practice"
 summary: >
-  Writing a complete class from a specification against the clock: FRQ 2, Class Design, timed and marked against the official rubric.
+  Writing a complete class from a specification against the clock: the 2026 released FRQ 2, timed and marked point by point against the official scoring guidelines.
 duration_min: 60
 tier: class-creation
 prerequisites: [l20, l21, l22, l23, l24, l25]
-tags: [frq-2]
+tags: [frq-2, checkpoint, unit-3]
+thinking_skills:
+  - critical-evaluation
+
+outcomes:
+  - write a complete class — header, private instance variables, constructor and method — from a written specification and a table of example calls, in 22 minutes with no autocomplete
+  - run the class-writing checklist over an answer before handing it in, and name what each line of the checklist protects
+  - mark an answer against the seven FRQ 2 scoring criteria and log every lost point with the rule that would have kept it
+resources:
+  - label: AP Central — 2026 free-response questions (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap26-frq-computer-science-a.pdf
+    note: Question 2 is today's timed question; open it when the timer starts, not before
+  - label: AP Central — 2026 scoring guidelines (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap26-sg-computer-science-a.pdf
+    note: Question 2's seven criteria and their decision rules; the first pages hold the rules for every FRQ
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: what you have beside you in the exam

@@ -6,3 +6,24 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l05, l27, l28]
 tags: [ced-4.6]
+thinking_skills:
+  - mental-modeling
+  - ethical-reasoning
+
+outcomes:
+  - open a text file with new Scanner(new File(name)), declare throws IOException, and say where a file name with no folder is looked for
+  - read a file to the end with a hasNext loop, using nextLine, next, nextInt and nextDouble, and say what each leaves behind
+  - split a line into fields with split and turn a field into a number with Integer.parseInt
+  - load a file whose first line is a count into parallel arrays, and report on the data
+project:
+  name: Marks File Analyser
+  brief: >
+    MarksFileAnalyser.java: read a count and then name,mark lines from marks.txt into two
+    parallel arrays, and report the average and the top score with who scored it.
+resources:
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: page 2 lists File and the Scanner methods the exam uses; page 1 has split and parseInt
+  - label: The Java Tutorials — Scanning
+    url: https://docs.oracle.com/javase/tutorial/essential/io/scanning.html
+    note: how Scanner breaks input into tokens; skim it, the Quick Reference is the exam's list

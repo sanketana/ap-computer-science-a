@@ -1007,12 +1007,14 @@ the exam in 2025–26; only reading is tested.
 
 **Concepts introduced.**
 - `new Scanner(new File("marks.txt"))`
-- `hasNext`, `hasNextInt`, `nextLine`, `nextInt`
+- `hasNext`, `next`, `nextLine`, `nextInt`, `nextDouble` — the Scanner methods on the Java Quick Reference
+  (`hasNextInt` and `hasNextLine` aren't on it)
 - `String.split`
 - `throws IOException` in a method header
 - loading file data into an array
 
-**Predict-then-run.** A `hasNextInt` loop over a file with one stray word in it. Where does it stop?
+**Predict-then-run.** A `hasNext` loop that reads with `nextInt`, over a file with one stray word in it.
+Where does it stop, and how?
 
 **Build.** `MarksFileAnalyser.java`: read marks from a file into an array and report the average and the
 top score.

@@ -6,3 +6,24 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l21, l22, l23, l24, l25]
 tags: [ced-4.1, ced-4.2]
+thinking_skills:
+  - ethical-reasoning
+  - critical-evaluation
+
+outcomes:
+  - describe a data set as records and fields, and say what question a given data set can and can't answer
+  - show how a record with no name can still identify a person, from fields that each look harmless
+  - name who is missing from a data set and how the way it was collected put them there
+  - write a class for one record that holds only the fields its question needs, and say why each one was dropped
+project:
+  name: Survey Record
+  brief: >
+    SurveyRecord.java, a Unit 3 class for one row of a sleep-and-screens survey, holding only the
+    fields the survey's question needs, with a note on every field that was dropped and why.
+resources:
+  - label: Privacy International — What is data protection?
+    url: https://privacyinternational.org/explainer/41/101-data-protection
+    note: a plain-language explainer of collecting only what you need, and consent
+  - label: Latanya Sweeney — Simple Demographics Often Identify People Uniquely
+    url: https://dataprivacylab.org/projects/identifiability/paper1.pdf
+    note: the study behind "ZIP code, birth date and sex identify most Americans"; read the abstract

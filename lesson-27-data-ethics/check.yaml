@@ -1,0 +1,38 @@
+# Unmarked self-check for lesson 27. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: short
+    prompt: |
+      A survey file has no names in it. Its fields are grade, birth month and how the student gets to
+      school. Is it anonymous? Explain in one or two sentences.
+    answer: |
+      Not necessarily. Anyone who knows a student's grade, birth month and travel can look for that
+      combination; if only one row has it, that row is the student — and every other field in it is
+      now known about them.
+    explanation: >
+      In this lesson's survey, every one of the 14 rows is unique on those three fields. Removing the
+      name isn't enough when a few ordinary fields together point at one person.
+  - id: q2
+    type: short
+    prompt: |
+      A school asks "How often do you use the library after 8 pm?" in an online poll that opens at
+      10 pm. Name one group the answers will under-count, and why.
+    answer: |
+      Students who aren't online at 10 pm — for example day scholars who go home and sleep earlier,
+      or anyone without a phone or internet at home. They can't answer, so the result mostly reflects
+      the students who are online late.
+    explanation: >
+      Bias in a data set often comes from how it was collected, not from anyone lying. Ask who could
+      answer, not only what they said.
+  - id: q3
+    type: short
+    prompt: |
+      Your SurveyRecord class answers one question: does screen time go with less sleep? Name one field
+      from the sign-up form you left out, and the reason.
+    answer: |
+      Any field the question doesn't need, with that reason. For example: the phone number — the
+      question never needs to contact anyone, and a stored phone number identifies the student and
+      can leak. Or "sees a counsellor" — sensitive, and not part of the question.
+    explanation: >
+      Collect only what the purpose needs. A field you never store can't be leaked, sold or misused.

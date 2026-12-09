@@ -1,0 +1,41 @@
+# Unmarked self-check for lesson 29. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Every pass swaps an element with its mirror image. Write down what it prints, then run it.
+    code_ref: lesson-29-array-algorithms/code/PredictReverse.java
+    answer: |
+      1 2 3 4
+    explanation: >
+      The loop runs for every index, not half of them. The first two passes reverse the array; the
+      last two swap the same pairs back. Reversing in place stops at a.length / 2.
+  - id: q2
+    type: short
+    prompt: |
+      To shift every element one place to the RIGHT (the last one falls off, index 0 keeps its
+      value), which way must the loop run, and why?
+    answer: |
+      From the end down: for (int i = a.length - 1; i > 0; i--) { a[i] = a[i - 1]; }. Each
+      element must be copied before the one to its left overwrites it, so the copying starts at
+      the end. Running forwards copies a[0] into every slot.
+    explanation: >
+      The rule from the shift-left prediction, mirrored: copy away from the direction of movement first.
+  - id: q3
+    type: short
+    prompt: |
+      This method is meant to return true if every score is a pass (50 or more). What's wrong with it?
+
+          for (int s : scores) {
+              if (s >= 50) {
+                  return true;
+              }
+          }
+          return false;
+    answer: |
+      It returns true as soon as it finds one pass, so it answers "is any score a pass?". An "all"
+      check returns false as soon as it finds a failure (s < 50), and returns true only after the
+      loop has finished.
+    explanation: >
+      "Any" can stop at the first yes; "all" can stop at the first no. Return true from inside the
+      loop only for "any".

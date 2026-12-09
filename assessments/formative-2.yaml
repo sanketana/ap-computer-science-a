@@ -1,9 +1,180 @@
-# 10 questions, 15 min. Write this once the lessons it covers exist.
-# Worked examples and the full field list: CONVENTION.md §6 and the kit's assessment-template.yaml
+# 10 questions, 15 min, on paper with no compiler. Held in lesson 27's first 15 minutes, after l26.
+# Units 2 and 3, with Unit 1 underneath them (Strings, objects, references); Unit 1 on its own had formative-1.
+# Every code answer was checked by running it on JDK 21.
 id: formative-2
-title:
+title: Where Units 2 and 3 stand
 kind: formative
-after:                           # the lesson id this runs after
-covers: []                       # the lesson ids it tests
+after: l26
+covers: [l12, l13, l15, l17, l18, l19, l22, l23, l24, l25]
 duration_min: 15
-questions: []
+questions:
+  - id: q1
+    type: single
+    lesson: l19
+    prompt: |
+      How many times does `count++` run?
+
+          int count = 0;
+          for (int i = 1; i < 20; i *= 2) {
+              count++;
+          }
+    options:
+      - { id: a, text: "4" }
+      - { id: b, text: "20" }
+      - { id: c, text: "5" }
+      - { id: d, text: "10" }
+    answer: c
+    explanation: >
+      i takes the values 1, 2, 4, 8 and 16; the next value, 32, fails i < 20. Five passes.
+      4 misses i = 1 or i = 16; 10 and 20 treat i *= 2 as if it were i++ or i += 2.
+  - id: q2
+    type: single
+    lesson: l12
+    prompt: |
+      What is printed?
+
+          int t = 31;
+          if (t > 30 || t < 10) {
+              System.out.print("extreme ");
+          }
+          if (t > 25) {
+              System.out.print("hot ");
+          } else if (t > 30) {
+              System.out.print("very hot ");
+          }
+    options:
+      - { id: a, text: "extreme hot" }
+      - { id: b, text: "extreme hot very hot" }
+      - { id: c, text: "hot" }
+      - { id: d, text: "extreme very hot" }
+    answer: a
+    explanation: >
+      The first if is on its own, and 31 > 30, so "extreme" prints. In the else-if chain the first
+      true condition wins: t > 25, so "hot" prints and the t > 30 branch is never checked.
+  - id: q3
+    type: single
+    lesson: l13
+    prompt: |
+      `x` and `y` are `int` variables. Which expression always has the same value as
+      `!(x >= 0 && y != 3)`?
+    options:
+      - { id: a, text: "x < 0 && y == 3" }
+      - { id: b, text: "x <= 0 || y == 3" }
+      - { id: c, text: "x < 0 || y != 3" }
+      - { id: d, text: "x < 0 || y == 3" }
+    answer: d
+    explanation: >
+      De Morgan: the ! flips && to || and flips each comparison. The opposite of x >= 0 is x < 0,
+      and the opposite of y != 3 is y == 3. a keeps &&; b flips >= to <=; c leaves != unflipped.
+  - id: q4
+    type: predict
+    lesson: l15
+    prompt: Before running, write down the three lines this prints.
+    code_ref: lesson-15-for-loops/code/PredictForWhile.java
+    answer: |
+      10 7 4 1
+      10 7 4 1
+      k is -2
+    explanation: >
+      Both loops print 10, 7, 4, 1 and stop when k is no longer above 0. The while loop's k was
+      declared outside it, so it still exists afterwards: its last value, 1 - 3, is -2.
+  - id: q5
+    type: predict
+    lesson: l17
+    prompt: Before running, write down the two lines this prints.
+    code_ref: lesson-17-string-algorithms/code/PredictBuild.java
+    answer: |
+      spots
+      2
+    explanation: >
+      result = letter + result puts each new letter in front, so the word comes out reversed:
+      "stops" backwards is "spots". There are two "s" letters.
+  - id: q6
+    type: short
+    lesson: l18
+    prompt: |
+      How many times does this print `*`? Show how you counted.
+
+          for (int i = 0; i < 4; i++) {
+              for (int j = i; j < 4; j++) {
+                  System.out.print("*");
+              }
+          }
+    answer: |
+      10. The inner loop runs 4 times when i is 0, then 3, 2 and 1: 4 + 3 + 2 + 1 = 10.
+    explanation: >
+      The inner loop starts at i, so it gets one shorter on each pass of the outer loop — a
+      triangle, not a 4 by 4 square of 16.
+  - id: q7
+    type: short
+    lesson: l22
+    prompt: |
+      A `Book` class has `private String title;` and this constructor:
+
+          public Book(String title) {
+              title = title;
+          }
+
+      After `Book b = new Book("Dune");`, `b.getTitle()` returns `null`. Why, and what is the fix?
+    answer: |
+      Inside the constructor, title means the parameter, which hides the instance variable. So
+      title = title copies the parameter into itself and the instance variable stays null.
+      Fix: this.title = title; (or give the parameter a different name).
+    explanation: Lesson 22's shadowing bug. this. reaches the instance variable.
+  - id: q8
+    type: predict
+    lesson: l23
+    prompt: Before running, write down the two lines this prints. It uses lesson 23's GiftCard class.
+    code_ref: lesson-23-accessors-mutators/code/PredictVoid.java
+    answer: |
+      false
+      Card G-3: 30
+    explanation: >
+      addValue(-20) is refused, so the card stays at 40. spend(15) leaves 25, addValue(5) makes
+      30, and spend(31) is more than the balance: it returns false and changes nothing.
+  - id: q9
+    type: predict
+    lesson: l24
+    prompt: Draw the arrows, then write down the three lines this prints. It uses lesson 24's Wallet class.
+    code_ref: lesson-24-passing-returning-objects/code/PredictRicher.java
+    answer: |
+      15
+      true
+      8
+    explanation: >
+      richer(x, null) returns x itself, not a copy, so y and x refer to the same wallet: adding 5
+      through y changes x. The last call returns the wallet holding 8.
+  - id: q10
+    type: single
+    lesson: l25
+    prompt: |
+      What is printed?
+
+          public class Badge {
+              private static int issued = 0;
+              private int id;
+
+              public Badge() {
+                  id = issued;
+                  issued++;
+              }
+
+              public int getId() { return id; }
+
+              public static int getIssued() { return issued; }
+          }
+
+          // in main:
+          Badge a = new Badge();
+          Badge b = new Badge();
+          Badge c = new Badge();
+          System.out.println(a.getId() + " " + c.getId() + " " + Badge.getIssued());
+    options:
+      - { id: a, text: "1 3 3" }
+      - { id: b, text: "0 2 3" }
+      - { id: c, text: "0 0 1" }
+      - { id: d, text: "0 2 2" }
+    answer: b
+    explanation: >
+      issued is static: one copy for the class. Each badge takes the current value as its id and
+      then adds one, so the ids are 0, 1, 2 and issued ends at 3.

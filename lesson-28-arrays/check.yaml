@@ -1,0 +1,31 @@
+# Unmarked self-check for lesson 28. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Write down every line this prints, and what happens at the end, then run it.
+    code_ref: lesson-28-arrays/code/PredictBounds.java
+    answer: |
+      0 0
+      1 7
+      2 7
+      3 16
+      then an ArrayIndexOutOfBoundsException: Index 4 out of bounds for length 4
+    explanation: >
+      new int[4] fills the array with 0s, so only indexes 1 and 3 add anything. The indexes are 0 to
+      3; i <= marks.length lets i reach 4, which doesn't exist, and the program stops before printing
+      the total. The fix is i < marks.length.
+  - id: q2
+    type: short
+    prompt: |
+      This loop is meant to double every score. Why doesn't it, and how would you fix it?
+
+          for (int s : scores) {
+              s = s * 2;
+          }
+    answer: |
+      s is a copy of each element, not the element itself, so doubling s leaves the array unchanged.
+      Use an indexed loop: for (int i = 0; i < scores.length; i++) { scores[i] = scores[i] * 2; }
+    explanation: >
+      An enhanced for loop can read every element but can't replace one. To change the array, you
+      need its index.
