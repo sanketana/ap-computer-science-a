@@ -1,0 +1,35 @@
+# Unmarked self-check for lesson 31. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: The list starts empty. Write down the one line this prints, then run it from the code folder.
+    code_ref: lesson-31-wrappers-arraylist/code/PredictSet.java
+    answer: |
+      eggs [bread, milk, rice]
+    explanation: >
+      add(0, "bread") puts bread at the front, so the list is [bread, milk, eggs] and eggs is at
+      index 2. set(2, "rice") puts rice there and hands back what it replaced: eggs. Printing an
+      ArrayList shows its elements in square brackets.
+  - id: q2
+    type: short
+    prompt: |
+      ArrayList<int> scores = new ArrayList<int>(); doesn't compile. Why not, and what do you
+      write instead?
+    answer: |
+      An ArrayList can only hold objects, and int is a primitive type. Write
+      ArrayList<Integer> scores = new ArrayList<Integer>(); and Java boxes each int into an
+      Integer when it goes in, and unboxes it when it comes out.
+    explanation: >
+      The compiler says "unexpected type, required: reference, found: int". Integer is the
+      wrapper class for int; Double is the one for double.
+  - id: q3
+    type: short
+    prompt: |
+      nums holds [10, 20, 30, 40]. After nums.remove(1), what are nums.get(1) and nums.size()?
+    answer: |
+      30 and 3. remove(1) takes out the element at index 1 (20), and every element after it moves
+      one place left.
+    explanation: >
+      An ArrayList never leaves a gap. The 1 is an index, not a value: on the exam, remove always
+      takes an index.

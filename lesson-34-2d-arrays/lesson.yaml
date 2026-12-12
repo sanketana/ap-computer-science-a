@@ -6,3 +6,22 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l18, l28]
 tags: [ced-4.11, ced-4.12]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - create a 2D array with new or an initialiser list, and say which of arr.length and arr[0].length is the rows and which the columns
+  - traverse a grid row by row and column by column with nested loops, and predict the order the elements come out
+  - use an enhanced for loop over a 2D array, knowing that each element it gives is a whole row
+project:
+  name: Identity Matrix
+  brief: >
+    IdentityMatrix.java: check whether a grid is an identity matrix, build an n x n one, and
+    return a grid's transpose, with every result returned rather than printed.
+resources:
+  - label: The Java Tutorials — Arrays (multidimensional arrays)
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html
+    note: the short section on arrays of arrays; the exam's 2D arrays are always rectangular
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: 2D arrays aren't on it — rows, columns and the two loop orders have to be known by heart

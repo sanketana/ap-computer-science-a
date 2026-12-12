@@ -6,3 +6,23 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l21, l22, l23, l24, l25, l29, l34]
 tags: [ced-4.13]
+thinking_skills:
+  - mental-modeling
+  - critical-evaluation
+
+outcomes:
+  - total or count along one row or one column of a grid, and search a grid for a value or an object
+  - check a cell's neighbours without going off the grid, using a bounds test before every access
+  - work with a 2D array of objects, knowing its elements start as null, and call methods on the objects in it
+project:
+  name: Tic Tac Toe
+  brief: >
+    TicTacToe.java: a class holding a 3 x 3 String[][] board, with moves that are checked before
+    they're placed and a winner method that counts each player's marks in every row and column.
+resources:
+  - label: AP Central — 2026 free-response questions (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap26-frq-computer-science-a.pdf
+    note: look at the shape of Question 4 (a 2D array of objects) after class; lesson 36 times it
+  - label: The Java Tutorials — Arrays
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html
+    note: arrays of objects start full of null, exactly like a 2D array of Strings

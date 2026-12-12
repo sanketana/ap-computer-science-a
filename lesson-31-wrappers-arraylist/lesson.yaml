@@ -6,3 +6,22 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l24, l28]
 tags: [ced-4.7, ced-4.8]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - make an ArrayList of Integer, Double or String objects, and say why it can't hold int or double directly
+  - use add, add at an index, get, set, remove and size, and say what set and remove hand back
+  - predict a list's contents after an insert or a remove, knowing that every later element shifts
+project:
+  name: Shopping List
+  brief: >
+    ShoppingList.java: items in an ArrayList<String> and their prices in a parallel ArrayList<Double>,
+    added to, inserted at the front, replaced and removed, printed after every step, with a total.
+resources:
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: the Integer, Double and ArrayList entries are this lesson's whole toolkit
+  - label: The Java Tutorials — Autoboxing and Unboxing
+    url: https://docs.oracle.com/javase/tutorial/java/data/autoboxing.html
+    note: what Java does when an int goes into an Integer and comes back out

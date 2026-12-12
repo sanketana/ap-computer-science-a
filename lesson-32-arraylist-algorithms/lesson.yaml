@@ -6,3 +6,23 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l24, l27, l29, l30, l31]
 tags: [ced-4.9, ced-4.10]
+thinking_skills:
+  - mental-modeling
+  - critical-evaluation
+
+outcomes:
+  - traverse an ArrayList with an indexed for loop and with an enhanced for loop, calling methods on the objects it holds
+  - explain why removing in a forward loop skips elements, and remove safely by walking backwards or stepping the index back
+  - filter a list into a new list, and say why an enhanced for loop can't remove from the list it walks
+project:
+  name: Student Roster
+  brief: >
+    StudentRoster.java: an ArrayList of Student objects loaded from lesson 30's marks.txt, with the
+    average, a new list of everyone below a threshold, and a method that removes them safely.
+resources:
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: the ArrayList methods; there's no remove-by-value on it, so every removal goes by index
+  - label: The Java Tutorials — The List Interface
+    url: https://docs.oracle.com/javase/tutorial/collections/interfaces/list.html
+    note: optional reading on lists in general; the exam needs only the six methods from lesson 31

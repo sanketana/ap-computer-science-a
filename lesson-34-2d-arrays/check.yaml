@@ -1,0 +1,34 @@
+# Unmarked self-check for lesson 34. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: The grid has 2 rows and 3 columns, and the loop bounds are swapped. Write down everything this prints and where it stops, then run it from the code folder.
+    code_ref: lesson-34-2d-arrays/code/PredictBounds2D.java
+    answer: |
+      1 2 4 5 and then ArrayIndexOutOfBoundsException: Index 2 out of bounds for length 2
+    explanation: >
+      r runs to grid[0].length, which is 3 (the columns), and c runs to grid.length, which is 2
+      (the rows). Rows 0 and 1 print their first two numbers; then r becomes 2, and there is no
+      row 2. On a square grid the swap goes unnoticed; on a rectangle it crashes or misses elements.
+  - id: q2
+    type: short
+    prompt: |
+      int[][] seats = new int[4][6]; What are seats.length and seats[0].length, and what does
+      seats[3][5] refer to?
+    answer: |
+      seats.length is 4, the number of rows; seats[0].length is 6, the number of columns.
+      seats[3][5] is the last row's last element — row 3, column 5.
+    explanation: >
+      The first size is always the rows. A 2D array is an array of rows, so its length is how many
+      rows it has, and each row's length is how many columns.
+  - id: q3
+    type: short
+    prompt: |
+      In for (int[] row : grid), what type is row, and why can't the loop variable be an int?
+    answer: |
+      row is an int[] — one whole row of the grid. The outer enhanced for walks the array of rows,
+      so each element it gives is a row; a second loop, for (int value : row), gives the ints.
+    explanation: >
+      Writing for (int x : grid) is a compile error: incompatible types, int[] cannot be converted
+      to int.

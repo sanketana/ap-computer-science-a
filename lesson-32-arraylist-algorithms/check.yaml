@@ -1,0 +1,37 @@
+# Unmarked self-check for lesson 32. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: The loop is meant to remove every four-letter name. Write down the list it prints, then run it from the code folder.
+    code_ref: lesson-32-arraylist-algorithms/code/PredictSkip.java
+    answer: |
+      [Ravi, Meera, Sam]
+    explanation: >
+      At i = 0 Asha is removed, and Ravi shifts into index 0 — but i moves on to 1, so Ravi is never
+      checked. At i = 2 Neha is removed and Sam shifts into index 2; i moves on to 3, which is past
+      the end. Ravi survives because he was skipped.
+  - id: q2
+    type: short
+    prompt: |
+      Rewrite the loop from q1 so that it removes every four-letter name. Give one of the two
+      standard fixes.
+    answer: |
+      Walk backwards: for (int i = names.size() - 1; i >= 0; i--) { if (names.get(i).length() == 4)
+      { names.remove(i); } }. Or keep the forward loop and write i--; straight after names.remove(i);
+      so the element that shifted into index i is checked next.
+    explanation: >
+      Walking backwards works because a remove only shifts the elements after i, and those have
+      already been checked.
+  - id: q3
+    type: short
+    prompt: |
+      A student writes if (list[i].getMark() < 60) for an ArrayList<Student> called list. What's
+      wrong, and what does FRQ 3's rubric do about it?
+    answer: |
+      [ ] is array syntax; an ArrayList is read with get. It should be list.get(i).getMark().
+      It doesn't compile, and on FRQ 3 using [ ] on an ArrayList loses the point for accessing the
+      list's elements.
+    explanation: >
+      The other points can still be earned, but the access point is gone. Check every [ ] in an
+      FRQ 3 answer before handing it in.

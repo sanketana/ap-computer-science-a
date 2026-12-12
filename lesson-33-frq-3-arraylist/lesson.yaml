@@ -6,3 +6,20 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l31, l32]
 tags: [frq-3]
+thinking_skills:
+  - critical-evaluation
+
+outcomes:
+  - write one FRQ 3 method over an ArrayList of objects — traverse, call accessors, test, accumulate and return — in 22 minutes with no autocomplete
+  - run the FRQ 3 checklist over an answer, catching array syntax on a list, a skipped element and a count that resets
+  - mark an answer against the five FRQ 3 scoring criteria and log every lost point with the rule that would have kept it
+resources:
+  - label: AP Central — 2026 free-response questions (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap26-frq-computer-science-a.pdf
+    note: Question 3 is today's timed question; open it when the timer starts, not before
+  - label: AP Central — 2026 scoring guidelines (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap26-sg-computer-science-a.pdf
+    note: Question 3's five criteria and their decision rules; the first pages hold the rules for every FRQ
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: the ArrayList methods are the only ones an FRQ 3 answer needs

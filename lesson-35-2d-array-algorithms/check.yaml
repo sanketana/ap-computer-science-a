@@ -1,0 +1,32 @@
+# Unmarked self-check for lesson 35. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: A 3 x 3 board of Strings, with one "X" placed in the middle. Write down what this prints, then run it from the code folder.
+    code_ref: lesson-35-2d-array-algorithms/code/PredictNullCell.java
+    answer: |
+      Nothing is printed: it stops at once with a NullPointerException, because board[0][0] is null.
+    explanation: >
+      new String[3][3] fills the grid with null — the default for objects. Calling equals on null
+      throws. Fill every square with "-" first (Tic Tac Toe's constructor does), or test
+      board[r][c] != null before calling a method on it.
+  - id: q2
+    type: short
+    prompt: |
+      Write the condition that is true only when row r, column c is on the grid called grid.
+    answer: |
+      r >= 0 && r < grid.length && c >= 0 && c < grid[0].length
+    explanation: >
+      Four tests, one for each edge. Put this before any access to grid[r][c], joined with &&, and
+      the short-circuit stops the access when the cell is off the grid.
+  - id: q3
+    type: short
+    prompt: |
+      Write a loop that adds up column 2 of an int[][] called grid. Which length bounds it?
+    answer: |
+      int total = 0; for (int r = 0; r < grid.length; r++) { total += grid[r][2]; }
+      It's bounded by grid.length, the number of rows, because walking down a column visits
+      one element in every row.
+    explanation: >
+      A row total is the mirror image: c runs to grid[0].length and r stays fixed.
