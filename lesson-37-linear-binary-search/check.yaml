@@ -1,0 +1,33 @@
+# Unmarked self-check for lesson 37. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Binary search for 3 in the array {7, 3, 9, 1, 5}, which isn't sorted. Write down what this prints, then run it from the code folder.
+    code_ref: lesson-37-linear-binary-search/code/PredictUnsorted.java
+    answer: |
+      -1. The first middle is 9, which is bigger than 3, so the search keeps only {7, 3}; its middle, 7, is
+      bigger than 3 too, so nothing is left. 3 is at index 1, but it's never looked at.
+    explanation: >
+      Binary search assumes the data is sorted and never checks. On unsorted data it doesn't crash; it
+      throws away the wrong half and quietly returns a wrong answer.
+  - id: q2
+    type: short
+    prompt: |
+      A sorted array has 1,000 elements. What is the greatest number of elements linear search might look
+      at to find a value? And binary search?
+    answer: |
+      Linear search: 1,000. Binary search: 10.
+    explanation: >
+      Linear search may have to look at every element. Binary search halves what's left with each look:
+      1,000, 500, 250, 125, 62, 31, 15, 7, 3, 1 — ten looks at most.
+  - id: q3
+    type: short
+    prompt: |
+      In a linear search, why is "return -1;" after the loop and not in an else inside it?
+    answer: |
+      Because "not found" is only known once every element has been looked at. An else inside the loop
+      would return -1 after looking at the first element alone.
+    explanation: >
+      The two returns mean different things: return i inside the loop says "found here, stop"; return -1
+      after it says "looked at everything, nothing matched".

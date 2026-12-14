@@ -6,3 +6,22 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l06, l17]
 tags: [ced-4.16]
+thinking_skills:
+  - mental-modeling
+
+outcomes:
+  - name the base case and the recursive case of a recursive method, and say why the recursive case moves toward the base case
+  - trace a recursive call with the call stack drawn as frames, giving the full output when the method prints before and after its call
+  - trace recursion on Strings with substring and on arrays with a start index, and explain why a missing base case ends in StackOverflowError
+project:
+  name: Tile Counter
+  brief: >
+    TileCounter.java: count the ways to cover a 2 x N wall with 2 x 1 tiles recursively — ways(n) is
+    ways(n - 1) + ways(n - 2) — printing every call indented by its depth, and counting the calls.
+resources:
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: substring and length are all the String recursion in this lesson uses
+  - label: The Java Tutorials — Returning a Value from a Method
+    url: https://docs.oracle.com/javase/tutorial/java/javaOO/returnvalue.html
+    note: a recursive call returns to the line that called it, exactly like any other method call

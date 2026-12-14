@@ -1,0 +1,35 @@
+# Unmarked self-check for lesson 40. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Recursive binary search for 50 in {3, 8, 12, 19, 25, 31, 40, 47}, counting every call. Write down what this prints, then run it from the code folder.
+    code_ref: lesson-40-recursive-search-merge-sort/code/PredictBinaryCalls.java
+    answer: |
+      -1 after 5 calls
+    explanation: >
+      The calls search (0, 7), (4, 7), (6, 7) and (7, 7) — mids 3, 5, 6 and 7, each smaller than 50 — and
+      then (8, 7), an empty range, which is the base case and returns -1. Four calls look at an element;
+      the fifth finds nothing left.
+  - id: q2
+    type: short
+    prompt: |
+      Merge [2 7 9] and [4 5]. Write the values in the order the merge takes them, and say which loop
+      copies the last ones.
+    answer: |
+      2, 4, 5, 7, 9. After 5 is taken the right piece is empty, so the loop that copies what's left of
+      the left piece takes 7 and 9.
+    explanation: >
+      Each step compares the front of each piece and takes the smaller. When one piece runs out, the
+      rest of the other is already in order and is copied as it is.
+  - id: q3
+    type: short
+    prompt: |
+      Merge sort on 8 elements: how many times is merge called, and does the right half's first merge
+      happen before or after the left half is completely sorted?
+    answer: |
+      7 merges (n - 1). The right half's first merge happens after: mergeSort on the left half doesn't
+      return until the left half is completely sorted.
+    explanation: >
+      The merges are 1 and 2 (pairs on the left), 3 (the left half), 4 and 5 (pairs on the right),
+      6 (the right half), and 7 (everything).

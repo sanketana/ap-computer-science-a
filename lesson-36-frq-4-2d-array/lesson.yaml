@@ -5,4 +5,21 @@ summary: >
 duration_min: 60
 tier: data-collections
 prerequisites: [l34, l35]
-tags: [frq-4]
+tags: [frq-4, checkpoint, unit-4]
+thinking_skills:
+  - critical-evaluation
+
+outcomes:
+  - write one FRQ 4 method over a 2D array of objects — choose the rows or columns to walk, call accessors, compare, accumulate and return — in 22 minutes with no autocomplete
+  - run the FRQ 4 checklist over an answer, catching swapped rows and columns, == between Strings and a return that comes too early
+  - mark an answer against the six FRQ 4 scoring criteria and log every lost point with the rule that would have kept it
+resources:
+  - label: AP Central — 2026 free-response questions (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap26-frq-computer-science-a.pdf
+    note: Question 4 is today's timed question; open it when the timer starts, not before
+  - label: AP Central — 2026 scoring guidelines (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap26-sg-computer-science-a.pdf
+    note: Question 4's six criteria and their decision rules; the first pages hold the rules for every FRQ
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: String's equals is the only method a typical FRQ 4 answer needs beyond the given accessors

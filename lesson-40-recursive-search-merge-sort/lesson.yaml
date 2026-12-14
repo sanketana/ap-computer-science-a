@@ -6,3 +6,23 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l37, l38, l39]
 tags: [ced-4.17]
+thinking_skills:
+  - mental-modeling
+  - critical-evaluation
+
+outcomes:
+  - trace recursive binary search call by call, giving low, high and mid for each call and the value returned
+  - trace merge sort on an array of up to eight elements, giving the order of the splits and merges and the pieces each merge joins
+  - count the calls each algorithm makes for a given input, and explain why merge sort does far less work than selection or insertion sort on large arrays
+project:
+  name: Merge Sort
+  brief: >
+    MergeSort.java: merge sort on an int[] — split in half, sort each half the same way, merge the two sorted
+    halves — printing every split and merge, indented by depth, so the order of the calls can be read off.
+resources:
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: nothing new is needed for merge sort; it's arrays, loops and recursion
+  - label: The Java Tutorials — Arrays
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html
+    note: merge sort's temporary array is made with new int[length], filled, then copied back

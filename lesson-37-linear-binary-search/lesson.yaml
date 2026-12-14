@@ -6,3 +6,23 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l19, l28, l32]
 tags: [ced-4.14]
+thinking_skills:
+  - mental-modeling
+  - critical-evaluation
+
+outcomes:
+  - write a linear search over an array or an ArrayList that returns the index of a match or -1, comparing Strings with equals
+  - trace an iterative binary search pass by pass, giving low, high and mid on each pass and the value it returns
+  - explain why binary search needs sorted data, and compare the most elements each search looks at for a given size
+project:
+  name: Search Comparer
+  brief: >
+    Search.java: a linear search and a binary search over the same sorted array, each counting the elements
+    it looks at, printed side by side for values at the start, the middle, the end and not there at all.
+resources:
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: String's compareTo is on it; that's what a binary search over names uses
+  - label: Java 21 API — String
+    url: https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html
+    note: compareTo's entry says exactly what the negative, zero and positive results mean

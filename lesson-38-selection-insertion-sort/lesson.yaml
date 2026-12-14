@@ -6,3 +6,23 @@ duration_min: 60
 tier: data-collections
 prerequisites: [l18, l19, l27, l32, l37]
 tags: [ced-4.15]
+thinking_skills:
+  - mental-modeling
+  - critical-evaluation
+
+outcomes:
+  - write selection sort and insertion sort on an int[], and selection sort on an array of objects by one of their fields
+  - give the state of an array after any pass of either sort, and say which sort produced a given state
+  - count the comparisons and swaps or shifts each sort makes, and explain why insertion sort is fast on data that is almost sorted
+project:
+  name: Sort Records
+  brief: >
+    SortRecords.java: selection sort on lesson 32's Student records by mark, and insertion sort on an int[]
+    of the same marks, printed pass by pass, each counting its comparisons and its swaps or shifts.
+resources:
+  - label: AP Central — Java Quick Reference (PDF)
+    url: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-java-quick-reference.pdf
+    note: compareTo and the ArrayList get and set are all a sort over a list of names needs
+  - label: The Java Tutorials — Arrays
+    url: https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html
+    note: an array of objects holds references, so a swap moves references, not the objects

@@ -1,0 +1,35 @@
+# Unmarked self-check for lesson 38. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: Two passes of insertion sort on {6, 4, 2, 9, 1}. Write down what the array holds afterwards, then run it from the code folder.
+    code_ref: lesson-38-selection-insertion-sort/code/PredictInsertion.java
+    answer: |
+      2 4 6 9 1
+    explanation: >
+      Pass 1 takes 4 and shifts 6 right: 4 6 2 9 1. Pass 2 takes 2 and shifts 6 and 4 right: 2 4 6 9 1.
+      The 1 at the end hasn't been looked at yet. Selection sort, after two passes, would start with
+      1 and 2 — the two smallest in the whole array.
+  - id: q2
+    type: short
+    prompt: |
+      An array of 10 numbers is already sorted. How many comparisons does selection sort make on it?
+      And insertion sort?
+    answer: |
+      Selection sort: 45. Insertion sort: 9.
+    explanation: >
+      Selection sort looks through everything that's left on every pass, whatever the data:
+      9 + 8 + ... + 1 = 45. Insertion sort compares each new value with the one before it, finds it's
+      not bigger, and stops: one comparison on each of 9 passes.
+  - id: q3
+    type: short
+    prompt: |
+      The array is 3 8 1 5 after one pass of a sort that started from 8 3 1 5. Which sort was it, and
+      how can you tell?
+    answer: |
+      Insertion sort. Selection sort's first pass would have put the smallest value, 1, at the front.
+      Insertion sort's first pass only puts the first two values in order: 3 8.
+    explanation: >
+      After pass k, selection sort's first k places hold the smallest values in the whole array;
+      insertion sort's first k + 1 places are only in order among themselves.

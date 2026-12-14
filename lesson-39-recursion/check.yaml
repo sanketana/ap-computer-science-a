@@ -1,0 +1,34 @@
+# Unmarked self-check for lesson 39. Never marked, never reported.
+id: check
+questions:
+  - id: q1
+    type: predict
+    prompt: A recursive sum with no base case. Write down what happens when sumTo(4) is called, then run it from the code folder.
+    code_ref: lesson-39-recursion/code/PredictNoBase.java
+    answer: |
+      Nothing is printed. The program stops with java.lang.StackOverflowError.
+    explanation: >
+      Nothing ever stops the calls: sumTo(4) calls sumTo(3), then 2, 1, 0, -1, and on, each adding a
+      frame that waits for the next. When the call stack runs out of room, Java throws
+      StackOverflowError. An if (n == 0) return 0; before the recursive call fixes it.
+  - id: q2
+    type: short
+    prompt: |
+      What does mystery(3) print if its first print line is removed, leaving only the print after the
+      recursive call?
+    answer: |
+      1 2 3
+    explanation: >
+      Work after the recursive call runs on the way back up. The deepest frame that prints is n = 1, so
+      it prints first; then the frames for 2 and 3 finish, in that order.
+  - id: q3
+    type: short
+    prompt: |
+      In countA(String s), which counts the letter "a", what is the base case, and what makes each
+      recursive call smaller?
+    answer: |
+      The base case is the empty String, which has no "a"s: return 0. Each call is on s.substring(1),
+      which is one letter shorter, so it always reaches the empty String.
+    explanation: >
+      Every recursive method needs both: an input it answers directly, and a recursive case that moves
+      toward it.
